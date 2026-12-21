@@ -33,7 +33,7 @@ jobs:
             ext: ""
             archive: tar.gz
           - label: macos-x86_64
-            os: macos-13
+            os: macos-latest
             target: x86_64-apple-darwin
             ext: ""
             archive: tar.gz
