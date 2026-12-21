@@ -1,0 +1,3610 @@
+(export
+	(version "E")
+	(design
+		(source "F:\\Desktop\\JLC-API\\target\\m2-bench-run\\project\\M2Bench.kicad_sch")
+		(date "2026-12-19T16:19:18")
+		(tool "Eeschema 11.0.0-rc1-260-g57c10c0b43")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "M2Bench.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf")
+			(description "100nF 50V X7R ±10%")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf")
+				(field
+					(name "Description") "100nF 50V X7R ±10%")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e1a4a280-8f61-4b2a-923d-d76dfde0a9b6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf")
+			(description "100nF 50V X7R ±10%")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf")
+				(field
+					(name "Description") "100nF 50V X7R ±10%")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8941bf1c-9c30-4e49-843a-5e8216af210a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf")
+			(description "100nF 50V X7R ±10%")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf")
+				(field
+					(name "Description") "100nF 50V X7R ±10%")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "648e221b-7bcc-4ab3-be77-eb6850385853")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf")
+			(description "100nF 50V X7R ±10%")
+			(fields
+				(field
+					(name "LCSC") "C14663")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf")
+				(field
+					(name "Description") "100nF 50V X7R ±10%")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "LCSC")
+				(value "C14663")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8b58fb4b-955f-4117-9b32-019af5640874")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_1810101111_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--1N4148W_C2099.pdf")
+			(description "1.25V@150mA 100V 150mA 1uA@75V 2A 4ns 500mW Standalone")
+			(fields
+				(field
+					(name "LCSC") "C2099")
+				(field
+					(name "MPN") "1N4148W")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing Electronics Technology Co., Ltd.")
+				(field
+					(name "Library Type") "extended")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1810101111_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--1N4148W_C2099.pdf")
+				(field
+					(name "Description") "1.25V@150mA 100V 150mA 1uA@75V 2A 4ns 500mW Standalone")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C2099")
+				(description "1.25V@150mA 100V 150mA 1uA@75V 2A 4ns 500mW Standalone")
+			)
+			(property
+				(name "LCSC")
+				(value "C2099")
+			)
+			(property
+				(name "MPN")
+				(value "1N4148W")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Jiangsu Changjing Electronics Technology Co., Ltd.")
+			)
+			(property
+				(name "Library Type")
+				(value "extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2bea5849-baed-43d9-a9d5-59dfcb289704")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_1810101111_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--1N4148W_C2099.pdf")
+			(description "1.25V@150mA 100V 150mA 1uA@75V 2A 4ns 500mW Standalone")
+			(fields
+				(field
+					(name "LCSC") "C2099")
+				(field
+					(name "MPN") "1N4148W")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing Electronics Technology Co., Ltd.")
+				(field
+					(name "Library Type") "extended")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1810101111_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--1N4148W_C2099.pdf")
+				(field
+					(name "Description") "1.25V@150mA 100V 150mA 1uA@75V 2A 4ns 500mW Standalone")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C2099")
+				(description "1.25V@150mA 100V 150mA 1uA@75V 2A 4ns 500mW Standalone")
+			)
+			(property
+				(name "LCSC")
+				(value "C2099")
+			)
+			(property
+				(name "MPN")
+				(value "1N4148W")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Jiangsu Changjing Electronics Technology Co., Ltd.")
+			)
+			(property
+				(name "Library Type")
+				(value "extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b6136407-00f7-4274-bffe-e0d095c84026")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_1810101111_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--1N4148W_C2099.pdf")
+			(description "1.25V@150mA 100V 150mA 1uA@75V 2A 4ns 500mW Standalone")
+			(fields
+				(field
+					(name "LCSC") "C2099")
+				(field
+					(name "MPN") "1N4148W")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing Electronics Technology Co., Ltd.")
+				(field
+					(name "Library Type") "extended")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1810101111_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--1N4148W_C2099.pdf")
+				(field
+					(name "Description") "1.25V@150mA 100V 150mA 1uA@75V 2A 4ns 500mW Standalone")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C2099")
+				(description "1.25V@150mA 100V 150mA 1uA@75V 2A 4ns 500mW Standalone")
+			)
+			(property
+				(name "LCSC")
+				(value "C2099")
+			)
+			(property
+				(name "MPN")
+				(value "1N4148W")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Jiangsu Changjing Electronics Technology Co., Ltd.")
+			)
+			(property
+				(name "Library Type")
+				(value "extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "894c6c58-99eb-4f16-a2d6-85ea8977843e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L1")
+			(value "LQW18ANR20G00D")
+			(footprint "lcsc-picker:LCSC_C307616")
+			(datasheet "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308111514_Murata-Electronics-LQW18ANR20G00D_C307616.pdf")
+			(description "120mA 2.4Ω 200nH Unshielded Inductor ±2%")
+			(fields
+				(field
+					(name "LCSC") "C307616")
+				(field
+					(name "MPN") "LQW18ANR20G00D")
+				(field
+					(name "Manufacturer") "Murata Electronics")
+				(field
+					(name "Library Type") "extended")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C307616")
+				(field
+					(name "Datasheet") "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308111514_Murata-Electronics-LQW18ANR20G00D_C307616.pdf")
+				(field
+					(name "Description") "120mA 2.4Ω 200nH Unshielded Inductor ±2%")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C307616")
+				(description "120mA 2.4Ω 200nH Unshielded Inductor ±2%")
+			)
+			(property
+				(name "LCSC")
+				(value "C307616")
+			)
+			(property
+				(name "MPN")
+				(value "LQW18ANR20G00D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata Electronics")
+			)
+			(property
+				(name "Library Type")
+				(value "extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7310850e-37e2-41df-b575-07175683ab81")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L2")
+			(value "LQW18ANR20G00D")
+			(footprint "lcsc-picker:LCSC_C307616")
+			(datasheet "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308111514_Murata-Electronics-LQW18ANR20G00D_C307616.pdf")
+			(description "120mA 2.4Ω 200nH Unshielded Inductor ±2%")
+			(fields
+				(field
+					(name "LCSC") "C307616")
+				(field
+					(name "MPN") "LQW18ANR20G00D")
+				(field
+					(name "Manufacturer") "Murata Electronics")
+				(field
+					(name "Library Type") "extended")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C307616")
+				(field
+					(name "Datasheet") "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308111514_Murata-Electronics-LQW18ANR20G00D_C307616.pdf")
+				(field
+					(name "Description") "120mA 2.4Ω 200nH Unshielded Inductor ±2%")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C307616")
+				(description "120mA 2.4Ω 200nH Unshielded Inductor ±2%")
+			)
+			(property
+				(name "LCSC")
+				(value "C307616")
+			)
+			(property
+				(name "MPN")
+				(value "LQW18ANR20G00D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata Electronics")
+			)
+			(property
+				(name "Library Type")
+				(value "extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "27b19ede-b864-49b9-b270-7582d886246e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L3")
+			(value "LQW18ANR20G00D")
+			(footprint "lcsc-picker:LCSC_C307616")
+			(datasheet "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308111514_Murata-Electronics-LQW18ANR20G00D_C307616.pdf")
+			(description "120mA 2.4Ω 200nH Unshielded Inductor ±2%")
+			(fields
+				(field
+					(name "LCSC") "C307616")
+				(field
+					(name "MPN") "LQW18ANR20G00D")
+				(field
+					(name "Manufacturer") "Murata Electronics")
+				(field
+					(name "Library Type") "extended")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C307616")
+				(field
+					(name "Datasheet") "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308111514_Murata-Electronics-LQW18ANR20G00D_C307616.pdf")
+				(field
+					(name "Description") "120mA 2.4Ω 200nH Unshielded Inductor ±2%")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C307616")
+				(description "120mA 2.4Ω 200nH Unshielded Inductor ±2%")
+			)
+			(property
+				(name "LCSC")
+				(value "C307616")
+			)
+			(property
+				(name "MPN")
+				(value "LQW18ANR20G00D")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata Electronics")
+			)
+			(property
+				(name "Library Type")
+				(value "extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c6c6a4ca-1d13-4e71-9803-3ee1168e7bef")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "2SA812(RANGE:300-400)")
+			(footprint "lcsc-picker:LCSC_C2132")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081920_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2SA812-RANGE-300-400_C2132.pdf")
+			(description "-55℃~+150℃ 1 PNP 100mA 100nA 180MHz 200mW 300mV 50V 5V 90 PNP")
+			(fields
+				(field
+					(name "LCSC") "C2132")
+				(field
+					(name "MPN") "2SA812(RANGE:300-400)")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing Electronics Technology Co., Ltd.")
+				(field
+					(name "Library Type") "extended")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C2132")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081920_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2SA812-RANGE-300-400_C2132.pdf")
+				(field
+					(name "Description") "-55℃~+150℃ 1 PNP 100mA 100nA 180MHz 200mW 300mV 50V 5V 90 PNP")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C2132")
+				(description "-55℃~+150℃ 1 PNP 100mA 100nA 180MHz 200mW 300mV 50V 5V 90 PNP")
+			)
+			(property
+				(name "LCSC")
+				(value "C2132")
+			)
+			(property
+				(name "MPN")
+				(value "2SA812(RANGE:300-400)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Jiangsu Changjing Electronics Technology Co., Ltd.")
+			)
+			(property
+				(name "Library Type")
+				(value "extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3bebf60f-e376-41e7-bfc7-a8023558e35d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q2")
+			(value "2N7002")
+			(footprint "Package_TO_SOT_SMD:SOT-23-3")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf")
+			(description "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V")
+			(fields
+				(field
+					(name "LCSC") "C8545")
+				(field
+					(name "MPN") "2N7002")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing Electronics Technology Co., Ltd.")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-3")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf")
+				(field
+					(name "Description") "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C8545")
+				(description "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V")
+			)
+			(property
+				(name "LCSC")
+				(value "C8545")
+			)
+			(property
+				(name "MPN")
+				(value "2N7002")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Jiangsu Changjing Electronics Technology Co., Ltd.")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c9de2dd1-a7b8-4e80-bea7-0ec67d905803")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q3")
+			(value "2SA812(RANGE:300-400)")
+			(footprint "lcsc-picker:LCSC_C2132")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081920_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2SA812-RANGE-300-400_C2132.pdf")
+			(description "-55℃~+150℃ 1 PNP 100mA 100nA 180MHz 200mW 300mV 50V 5V 90 PNP")
+			(fields
+				(field
+					(name "LCSC") "C2132")
+				(field
+					(name "MPN") "2SA812(RANGE:300-400)")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing Electronics Technology Co., Ltd.")
+				(field
+					(name "Library Type") "extended")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C2132")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081920_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2SA812-RANGE-300-400_C2132.pdf")
+				(field
+					(name "Description") "-55℃~+150℃ 1 PNP 100mA 100nA 180MHz 200mW 300mV 50V 5V 90 PNP")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C2132")
+				(description "-55℃~+150℃ 1 PNP 100mA 100nA 180MHz 200mW 300mV 50V 5V 90 PNP")
+			)
+			(property
+				(name "LCSC")
+				(value "C2132")
+			)
+			(property
+				(name "MPN")
+				(value "2SA812(RANGE:300-400)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Jiangsu Changjing Electronics Technology Co., Ltd.")
+			)
+			(property
+				(name "Library Type")
+				(value "extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e03b68e2-bb88-4235-9713-18a1636e6aee")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q4")
+			(value "2N7002")
+			(footprint "Package_TO_SOT_SMD:SOT-23-3")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf")
+			(description "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V")
+			(fields
+				(field
+					(name "LCSC") "C8545")
+				(field
+					(name "MPN") "2N7002")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing Electronics Technology Co., Ltd.")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-3")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf")
+				(field
+					(name "Description") "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C8545")
+				(description "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V")
+			)
+			(property
+				(name "LCSC")
+				(value "C8545")
+			)
+			(property
+				(name "MPN")
+				(value "2N7002")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Jiangsu Changjing Electronics Technology Co., Ltd.")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "be0e5903-9ba7-4d8e-84b9-6cb4d7fcdce6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q5")
+			(value "2SA812(RANGE:300-400)")
+			(footprint "lcsc-picker:LCSC_C2132")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081920_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2SA812-RANGE-300-400_C2132.pdf")
+			(description "-55℃~+150℃ 1 PNP 100mA 100nA 180MHz 200mW 300mV 50V 5V 90 PNP")
+			(fields
+				(field
+					(name "LCSC") "C2132")
+				(field
+					(name "MPN") "2SA812(RANGE:300-400)")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing Electronics Technology Co., Ltd.")
+				(field
+					(name "Library Type") "extended")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C2132")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081920_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2SA812-RANGE-300-400_C2132.pdf")
+				(field
+					(name "Description") "-55℃~+150℃ 1 PNP 100mA 100nA 180MHz 200mW 300mV 50V 5V 90 PNP")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C2132")
+				(description "-55℃~+150℃ 1 PNP 100mA 100nA 180MHz 200mW 300mV 50V 5V 90 PNP")
+			)
+			(property
+				(name "LCSC")
+				(value "C2132")
+			)
+			(property
+				(name "MPN")
+				(value "2SA812(RANGE:300-400)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Jiangsu Changjing Electronics Technology Co., Ltd.")
+			)
+			(property
+				(name "Library Type")
+				(value "extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "47780389-fa38-4bc7-8adb-587ac93390b5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q6")
+			(value "2N7002")
+			(footprint "Package_TO_SOT_SMD:SOT-23-3")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf")
+			(description "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V")
+			(fields
+				(field
+					(name "LCSC") "C8545")
+				(field
+					(name "MPN") "2N7002")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing Electronics Technology Co., Ltd.")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-3")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf")
+				(field
+					(name "Description") "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C8545")
+				(description "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V")
+			)
+			(property
+				(name "LCSC")
+				(value "C8545")
+			)
+			(property
+				(name "MPN")
+				(value "2N7002")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Jiangsu Changjing Electronics Technology Co., Ltd.")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7ebf0c5a-cbe6-4a53-9b3c-89ce79126fc6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+			(description "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(Uniroyal Elec)")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+				(field
+					(name "Description") "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL(Uniroyal Elec)")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "41fb99e9-8c24-44c5-a8cd-5777b239a4ab")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "0402WGF2001TCE")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0402WGF2001TCE_C4109.pdf")
+			(description "-55℃~+155℃ 2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃")
+			(fields
+				(field
+					(name "LCSC") "C4109")
+				(field
+					(name "MPN") "0402WGF2001TCE")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(Uniroyal Elec)")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0402WGF2001TCE_C4109.pdf")
+				(field
+					(name "Description") "-55℃~+155℃ 2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C4109")
+			)
+			(property
+				(name "MPN")
+				(value "0402WGF2001TCE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL(Uniroyal Elec)")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fa9c50e7-01db-4f58-844b-79cebb229108")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+			(description "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(Uniroyal Elec)")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+				(field
+					(name "Description") "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL(Uniroyal Elec)")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e60119db-6fcc-4023-8f94-7b6eef0d0aae")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "0402WGF2001TCE")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0402WGF2001TCE_C4109.pdf")
+			(description "-55℃~+155℃ 2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃")
+			(fields
+				(field
+					(name "LCSC") "C4109")
+				(field
+					(name "MPN") "0402WGF2001TCE")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(Uniroyal Elec)")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0402WGF2001TCE_C4109.pdf")
+				(field
+					(name "Description") "-55℃~+155℃ 2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C4109")
+			)
+			(property
+				(name "MPN")
+				(value "0402WGF2001TCE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL(Uniroyal Elec)")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "338d5960-d73d-43a3-9f17-77ab62d2317f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+			(description "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(Uniroyal Elec)")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+				(field
+					(name "Description") "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL(Uniroyal Elec)")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "98eb3b61-8c67-467d-8826-4f2558a822e6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "0402WGF2001TCE")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0402WGF2001TCE_C4109.pdf")
+			(description "-55℃~+155℃ 2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃")
+			(fields
+				(field
+					(name "LCSC") "C4109")
+				(field
+					(name "MPN") "0402WGF2001TCE")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(Uniroyal Elec)")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0402WGF2001TCE_C4109.pdf")
+				(field
+					(name "Description") "-55℃~+155℃ 2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C4109")
+			)
+			(property
+				(name "MPN")
+				(value "0402WGF2001TCE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL(Uniroyal Elec)")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0444e9be-05b3-4936-9a38-09ded27bbbc2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+			(description "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃")
+			(fields
+				(field
+					(name "LCSC") "C25804")
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(Uniroyal Elec)")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf")
+				(field
+					(name "Description") "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C25804")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL(Uniroyal Elec)")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f1130a52-b95c-4cfc-ace4-f7563a74f09b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "0402WGF2001TCE")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0402WGF2001TCE_C4109.pdf")
+			(description "-55℃~+155℃ 2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃")
+			(fields
+				(field
+					(name "LCSC") "C4109")
+				(field
+					(name "MPN") "0402WGF2001TCE")
+				(field
+					(name "Manufacturer") "UNI-ROYAL(Uniroyal Elec)")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0402WGF2001TCE_C4109.pdf")
+				(field
+					(name "Description") "-55℃~+155℃ 2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "LCSC")
+				(value "C4109")
+			)
+			(property
+				(name "MPN")
+				(value "0402WGF2001TCE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL(Uniroyal Elec)")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "32819620-7898-4f70-8ecb-de9c2796d824")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "NE5532DR")
+			(footprint "lcsc-picker:LCSC_C7426")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_1809301912_Texas-Instruments-NE5532DR_C7426.pdf")
+			(description "-15V~15V 0℃~+70℃ 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/℃ 9V/us Built-in compensation")
+			(fields
+				(field
+					(name "LCSC") "C7426")
+				(field
+					(name "MPN") "NE5532DR")
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C7426")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1809301912_Texas-Instruments-NE5532DR_C7426.pdf")
+				(field
+					(name "Description") "-15V~15V 0℃~+70℃ 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/℃ 9V/us Built-in compensation")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C7426")
+				(description "-15V~15V 0℃~+70℃ 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/℃ 9V/us Built-in compensation")
+			)
+			(property
+				(name "LCSC")
+				(value "C7426")
+			)
+			(property
+				(name "MPN")
+				(value "NE5532DR")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "851a0b27-de5f-4a2a-9afb-75980baa8dfc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "NE5532DR")
+			(footprint "lcsc-picker:LCSC_C7426")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_1809301912_Texas-Instruments-NE5532DR_C7426.pdf")
+			(description "-15V~15V 0℃~+70℃ 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/℃ 9V/us Built-in compensation")
+			(fields
+				(field
+					(name "LCSC") "C7426")
+				(field
+					(name "MPN") "NE5532DR")
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C7426")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1809301912_Texas-Instruments-NE5532DR_C7426.pdf")
+				(field
+					(name "Description") "-15V~15V 0℃~+70℃ 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/℃ 9V/us Built-in compensation")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C7426")
+				(description "-15V~15V 0℃~+70℃ 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/℃ 9V/us Built-in compensation")
+			)
+			(property
+				(name "LCSC")
+				(value "C7426")
+			)
+			(property
+				(name "MPN")
+				(value "NE5532DR")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5b75e3cd-2b7a-476d-b3ad-88c8ecca81e1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "NE5532DR")
+			(footprint "lcsc-picker:LCSC_C7426")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_1809301912_Texas-Instruments-NE5532DR_C7426.pdf")
+			(description "-15V~15V 0℃~+70℃ 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/℃ 9V/us Built-in compensation")
+			(fields
+				(field
+					(name "LCSC") "C7426")
+				(field
+					(name "MPN") "NE5532DR")
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "Library Type") "basic")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C7426")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1809301912_Texas-Instruments-NE5532DR_C7426.pdf")
+				(field
+					(name "Description") "-15V~15V 0℃~+70℃ 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/℃ 9V/us Built-in compensation")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C7426")
+				(description "-15V~15V 0℃~+70℃ 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/℃ 9V/us Built-in compensation")
+			)
+			(property
+				(name "LCSC")
+				(value "C7426")
+			)
+			(property
+				(name "MPN")
+				(value "NE5532DR")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Library Type")
+				(value "basic")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2bf0f192-3b00-40c1-b5dc-8fe14590679c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Y1")
+			(value "X322525MMB4SI")
+			(footprint "lcsc-picker:LCSC_C70582")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X322525MMB4SI_C70582.pdf")
+			(description "-40℃~+85℃ 10pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm")
+			(fields
+				(field
+					(name "LCSC") "C70582")
+				(field
+					(name "MPN") "X322525MMB4SI")
+				(field
+					(name "Manufacturer") "YXC Crystal Oscillators")
+				(field
+					(name "Library Type") "extended")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C70582")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X322525MMB4SI_C70582.pdf")
+				(field
+					(name "Description") "-40℃~+85℃ 10pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C70582")
+				(description "-40℃~+85℃ 10pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm")
+			)
+			(property
+				(name "LCSC")
+				(value "C70582")
+			)
+			(property
+				(name "MPN")
+				(value "X322525MMB4SI")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YXC Crystal Oscillators")
+			)
+			(property
+				(name "Library Type")
+				(value "extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1926bebd-e873-4021-b8df-ff12f7c2e2ea")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Y2")
+			(value "X322525MMB4SI")
+			(footprint "lcsc-picker:LCSC_C70582")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X322525MMB4SI_C70582.pdf")
+			(description "-40℃~+85℃ 10pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm")
+			(fields
+				(field
+					(name "LCSC") "C70582")
+				(field
+					(name "MPN") "X322525MMB4SI")
+				(field
+					(name "Manufacturer") "YXC Crystal Oscillators")
+				(field
+					(name "Library Type") "extended")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C70582")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X322525MMB4SI_C70582.pdf")
+				(field
+					(name "Description") "-40℃~+85℃ 10pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C70582")
+				(description "-40℃~+85℃ 10pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm")
+			)
+			(property
+				(name "LCSC")
+				(value "C70582")
+			)
+			(property
+				(name "MPN")
+				(value "X322525MMB4SI")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YXC Crystal Oscillators")
+			)
+			(property
+				(name "Library Type")
+				(value "extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3fdec758-ed82-4f69-8ee9-25cff7d7eb25")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Y3")
+			(value "X322525MMB4SI")
+			(footprint "lcsc-picker:LCSC_C70582")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X322525MMB4SI_C70582.pdf")
+			(description "-40℃~+85℃ 10pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm")
+			(fields
+				(field
+					(name "LCSC") "C70582")
+				(field
+					(name "MPN") "X322525MMB4SI")
+				(field
+					(name "Manufacturer") "YXC Crystal Oscillators")
+				(field
+					(name "Library Type") "extended")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C70582")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X322525MMB4SI_C70582.pdf")
+				(field
+					(name "Description") "-40℃~+85℃ 10pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm")
+			)
+			(libsource
+				(lib "lcsc-picker")
+				(part "LCSC_C70582")
+				(description "-40℃~+85℃ 10pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm")
+			)
+			(property
+				(name "LCSC")
+				(value "C70582")
+			)
+			(property
+				(name "MPN")
+				(value "X322525MMB4SI")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YXC Crystal Oscillators")
+			)
+			(property
+				(name "Library Type")
+				(value "extended")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "M2Bench.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4ea6e77c-d923-4500-9915-e76abd59adf5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "lcsc-picker")
+			(part "LCSC_C2099")
+			(description "1.25V@150mA 100V 150mA 1uA@75V 2A 4ns 500mW Standalone")
+			(docs "https://www.lcsc.com/datasheet/lcsc_datasheet_1810101111_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--1N4148W_C2099.pdf")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "1N4148W")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1810101111_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--1N4148W_C2099.pdf")
+				(field
+					(name "Description") "1.25V@150mA 100V 150mA 1uA@75V 2A 4ns 500mW Standalone")
+				(field
+					(name "MPN") "1N4148W")
+				(field
+					(name "LCSC") "C2099")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing Electronics Technology Co., Ltd.")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "lcsc-picker")
+			(part "LCSC_C2132")
+			(description "-55℃~+150℃ 1 PNP 100mA 100nA 180MHz 200mW 300mV 50V 5V 90 PNP")
+			(docs "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081920_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2SA812-RANGE-300-400_C2132.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "2SA812(RANGE:300-400)")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C2132")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081920_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2SA812-RANGE-300-400_C2132.pdf")
+				(field
+					(name "Description") "-55℃~+150℃ 1 PNP 100mA 100nA 180MHz 200mW 300mV 50V 5V 90 PNP")
+				(field
+					(name "MPN") "2SA812(RANGE:300-400)")
+				(field
+					(name "LCSC") "C2132")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing Electronics Technology Co., Ltd.")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "B")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "E")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "C")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "lcsc-picker")
+			(part "LCSC_C307616")
+			(description "120mA 2.4Ω 200nH Unshielded Inductor ±2%")
+			(docs "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308111514_Murata-Electronics-LQW18ANR20G00D_C307616.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "LQW18ANR20G00D")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C307616")
+				(field
+					(name "Datasheet") "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308111514_Murata-Electronics-LQW18ANR20G00D_C307616.pdf")
+				(field
+					(name "Description") "120mA 2.4Ω 200nH Unshielded Inductor ±2%")
+				(field
+					(name "LCSC") "C307616")
+				(field
+					(name "MPN") "LQW18ANR20G00D")
+				(field
+					(name "Manufacturer") "Murata Electronics")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "lcsc-picker")
+			(part "LCSC_C70582")
+			(description "-40℃~+85℃ 10pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm")
+			(docs "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X322525MMB4SI_C70582.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "X322525MMB4SI")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C70582")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X322525MMB4SI_C70582.pdf")
+				(field
+					(name "Description") "-40℃~+85℃ 10pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm")
+				(field
+					(name "LCSC") "C70582")
+				(field
+					(name "MPN") "X322525MMB4SI")
+				(field
+					(name "Manufacturer") "YXC Crystal Oscillators")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OSC1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "OSC2")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "lcsc-picker")
+			(part "LCSC_C7426")
+			(description "-15V~15V 0℃~+70℃ 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/℃ 9V/us Built-in compensation")
+			(docs "https://www.lcsc.com/datasheet/lcsc_datasheet_1809301912_Texas-Instruments-NE5532DR_C7426.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "NE5532DR")
+				(field
+					(name "Footprint") "lcsc-picker:LCSC_C7426")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1809301912_Texas-Instruments-NE5532DR_C7426.pdf")
+				(field
+					(name "Description") "-15V~15V 0℃~+70℃ 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/℃ 9V/us Built-in compensation")
+				(field
+					(name "LCSC") "C7426")
+				(field
+					(name "MPN") "NE5532DR")
+				(field
+					(name "Manufacturer") "Texas Instruments")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OUT1")
+					(type "output")
+				)
+				(pin
+					(num "2")
+					(name "IN1-")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "IN1+")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "VCC-/GND")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "IN2+")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "IN2-")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "OUT2")
+					(type "output")
+				)
+				(pin
+					(num "8")
+					(name "VCC+")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "lcsc-picker")
+			(part "LCSC_C8545")
+			(description "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V")
+			(docs "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "2N7002")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-3")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf")
+				(field
+					(name "Description") "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V")
+				(field
+					(name "MPN") "2N7002")
+				(field
+					(name "LCSC") "C8545")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing Electronics Technology Co., Ltd.")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "G")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "D")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "lcsc-picker")
+			(uri "${KIPRJMOD}/lcsc-picker/symbols/lcsc-picker.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "Net-(U1-IN1+)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "IN1+_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "IN2+_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "Net-(U1-IN1-)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "IN1-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "IN2-_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "Net-(U1-OUT1)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "OUT1_1")
+				(pintype "output")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "OUT2_7")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "4")
+			(name "Net-(U2-IN1+)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "IN1+_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "IN2+_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "Net-(U2-IN1-)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "IN1-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "IN2-_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "Net-(U2-OUT1)")
+			(class "Default")
+			(node
+				(ref "L2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "OUT1_1")
+				(pintype "output")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "OUT2_7")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "7")
+			(name "Net-(U3-IN1+)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "IN1+_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "5")
+				(pinfunction "IN2+_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "Net-(U3-IN1-)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "IN1-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "6")
+				(pinfunction "IN2-_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "Net-(U3-OUT1)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "OUT1_1")
+				(pintype "output")
+			)
+			(node
+				(ref "U3")
+				(pin "7")
+				(pinfunction "OUT2_7")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "10")
+			(name "unconnected-(C1-Pad1)")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "unconnected-(C1-Pad2)")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "unconnected-(C2-Pad1)")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "unconnected-(C2-Pad2)")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "unconnected-(C3-Pad1)")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "unconnected-(C3-Pad2)")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "unconnected-(C4-Pad1)")
+			(class "Default")
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "unconnected-(C4-Pad2)")
+			(class "Default")
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "unconnected-(D1-A-Pad2)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "unconnected-(D1-K-Pad1)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "unconnected-(D2-A-Pad2)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "unconnected-(D2-K-Pad1)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "unconnected-(D3-A-Pad2)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "unconnected-(D3-K-Pad1)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "unconnected-(L1-Pad1)")
+			(class "Default")
+			(node
+				(ref "L1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "unconnected-(L1-Pad2)")
+			(class "Default")
+			(node
+				(ref "L1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "unconnected-(L2-Pad2)")
+			(class "Default")
+			(node
+				(ref "L2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "unconnected-(L3-Pad1)")
+			(class "Default")
+			(node
+				(ref "L3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "unconnected-(L3-Pad2)")
+			(class "Default")
+			(node
+				(ref "L3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "unconnected-(Q1-B-Pad1)")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "B_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "unconnected-(Q1-C-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "unconnected-(Q1-E-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "E_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "unconnected-(Q2-D-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "unconnected-(Q2-G-Pad1)")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "unconnected-(Q2-S-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "unconnected-(Q3-B-Pad1)")
+			(class "Default")
+			(node
+				(ref "Q3")
+				(pin "1")
+				(pinfunction "B_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "unconnected-(Q3-C-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q3")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "37")
+			(name "unconnected-(Q3-E-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q3")
+				(pin "2")
+				(pinfunction "E_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "38")
+			(name "unconnected-(Q4-D-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q4")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "39")
+			(name "unconnected-(Q4-G-Pad1)")
+			(class "Default")
+			(node
+				(ref "Q4")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
+			(name "unconnected-(Q4-S-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q4")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "unconnected-(Q5-B-Pad1)")
+			(class "Default")
+			(node
+				(ref "Q5")
+				(pin "1")
+				(pinfunction "B_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "42")
+			(name "unconnected-(Q5-C-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q5")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "43")
+			(name "unconnected-(Q5-E-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q5")
+				(pin "2")
+				(pinfunction "E_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "unconnected-(Q6-D-Pad3)")
+			(class "Default")
+			(node
+				(ref "Q6")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "45")
+			(name "unconnected-(Q6-G-Pad1)")
+			(class "Default")
+			(node
+				(ref "Q6")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "46")
+			(name "unconnected-(Q6-S-Pad2)")
+			(class "Default")
+			(node
+				(ref "Q6")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "47")
+			(name "unconnected-(R1-Pad1)")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "48")
+			(name "unconnected-(R1-Pad2)")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "49")
+			(name "unconnected-(R2-Pad1)")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "50")
+			(name "unconnected-(R2-Pad2)")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "51")
+			(name "unconnected-(R3-Pad1)")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "52")
+			(name "unconnected-(R3-Pad2)")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "53")
+			(name "unconnected-(R4-Pad1)")
+			(class "Default")
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(R4-Pad2)")
+			(class "Default")
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "55")
+			(name "unconnected-(R5-Pad1)")
+			(class "Default")
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "56")
+			(name "unconnected-(R5-Pad2)")
+			(class "Default")
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "57")
+			(name "unconnected-(R6-Pad1)")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "58")
+			(name "unconnected-(R6-Pad2)")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(R7-Pad1)")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(R7-Pad2)")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "61")
+			(name "unconnected-(R8-Pad1)")
+			(class "Default")
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "62")
+			(name "unconnected-(R8-Pad2)")
+			(class "Default")
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "63")
+			(name "unconnected-(U1-VCC+-Pad8)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "VCC+_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "64")
+			(name "unconnected-(U1-VCC-{slash}GND-Pad4)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "VCC-/GND_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "65")
+			(name "unconnected-(U2-VCC+-Pad8)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "VCC+_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "66")
+			(name "unconnected-(U2-VCC-{slash}GND-Pad4)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "VCC-/GND_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(U3-VCC+-Pad8)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "8")
+				(pinfunction "VCC+_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(U3-VCC-{slash}GND-Pad4)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "VCC-/GND_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(Y1-GND-Pad2)")
+			(class "Default")
+			(node
+				(ref "Y1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(Y1-GND-Pad4)")
+			(class "Default")
+			(node
+				(ref "Y1")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(Y1-OSC1-Pad1)")
+			(class "Default")
+			(node
+				(ref "Y1")
+				(pin "1")
+				(pinfunction "OSC1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(Y1-OSC2-Pad3)")
+			(class "Default")
+			(node
+				(ref "Y1")
+				(pin "3")
+				(pinfunction "OSC2_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(Y2-GND-Pad2)")
+			(class "Default")
+			(node
+				(ref "Y2")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(Y2-GND-Pad4)")
+			(class "Default")
+			(node
+				(ref "Y2")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(Y2-OSC1-Pad1)")
+			(class "Default")
+			(node
+				(ref "Y2")
+				(pin "1")
+				(pinfunction "OSC1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "76")
+			(name "unconnected-(Y2-OSC2-Pad3)")
+			(class "Default")
+			(node
+				(ref "Y2")
+				(pin "3")
+				(pinfunction "OSC2_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "77")
+			(name "unconnected-(Y3-GND-Pad2)")
+			(class "Default")
+			(node
+				(ref "Y3")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "78")
+			(name "unconnected-(Y3-GND-Pad4)")
+			(class "Default")
+			(node
+				(ref "Y3")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "79")
+			(name "unconnected-(Y3-OSC1-Pad1)")
+			(class "Default")
+			(node
+				(ref "Y3")
+				(pin "1")
+				(pinfunction "OSC1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "80")
+			(name "unconnected-(Y3-OSC2-Pad3)")
+			(class "Default")
+			(node
+				(ref "Y3")
+				(pin "3")
+				(pinfunction "OSC2_3")
+				(pintype "passive")
+			)
+		)
+	)
+)

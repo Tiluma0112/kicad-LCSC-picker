@@ -1,0 +1,7 @@
+# Windows x64, CPython 3.14. KiCad 11 needs the project's generated
+# kicad-python 0.10.0.dev0 bindings, installed separately by install.py.
+wxPython==4.2.5
+protobuf==5.29.6
+pynng==0.9.0
+jsonschema==4.26.0
+cffi==2.1.0

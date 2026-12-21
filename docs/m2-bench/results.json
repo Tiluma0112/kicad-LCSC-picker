@@ -1,0 +1,1424 @@
+{
+  "kicad": "F:\\KiCad11.0\\11.0",
+  "catalog": "F:\\Desktop\\JLC-API\\target\\catalog-full-data",
+  "cold_prepare": {
+    "C4109": {
+      "ms": 1650.9,
+      "convert": [],
+      "review": false,
+      "symbol": "kicad_matched",
+      "footprint": "kicad_matched",
+      "selected": {
+        "symbol": "Device:R",
+        "footprint": "Resistor_SMD:R_0402_1005Metric"
+      }
+    },
+    "C2099": {
+      "ms": 2247.0,
+      "convert": [
+        "symbol"
+      ],
+      "review": true,
+      "symbol": "pending_user",
+      "footprint": "kicad_matched",
+      "selected": {
+        "symbol": null,
+        "footprint": "Diode_SMD:D_SOD-123"
+      }
+    },
+    "C81598": {
+      "ms": 2595.3,
+      "convert": [
+        "symbol"
+      ],
+      "review": true,
+      "symbol": "pending_user",
+      "footprint": "kicad_matched",
+      "selected": {
+        "symbol": null,
+        "footprint": "Diode_SMD:D_SOD-123"
+      }
+    },
+    "C8545": {
+      "ms": 1650.4,
+      "convert": [
+        "symbol"
+      ],
+      "review": true,
+      "symbol": "pending_user",
+      "footprint": "kicad_matched",
+      "selected": {
+        "symbol": null,
+        "footprint": "Package_TO_SOT_SMD:SOT-23-3"
+      }
+    },
+    "C70582": {
+      "ms": 2640.2,
+      "convert": [
+        "footprint",
+        "symbol"
+      ],
+      "review": true,
+      "symbol": "pending_user",
+      "footprint": "pending_user",
+      "selected": {
+        "symbol": null,
+        "footprint": null
+      }
+    },
+    "C7426": {
+      "ms": 2101.3,
+      "convert": [
+        "footprint",
+        "symbol"
+      ],
+      "review": true,
+      "symbol": "pending_user",
+      "footprint": "pending_user",
+      "selected": {
+        "symbol": null,
+        "footprint": null
+      }
+    },
+    "C2132": {
+      "ms": 1553.9,
+      "convert": [
+        "footprint",
+        "symbol"
+      ],
+      "review": true,
+      "symbol": "pending_user",
+      "footprint": "pending_user",
+      "selected": {
+        "symbol": null,
+        "footprint": null
+      }
+    },
+    "C307616": {
+      "ms": 1468.8,
+      "convert": [
+        "footprint",
+        "symbol"
+      ],
+      "review": true,
+      "symbol": "pending_user",
+      "footprint": "pending_user",
+      "selected": {
+        "symbol": null,
+        "footprint": null
+      }
+    },
+    "C49326239": {
+      "ms": 2209.7,
+      "convert": [
+        "footprint",
+        "symbol"
+      ],
+      "review": true,
+      "symbol": "pending_user",
+      "footprint": "pending_user",
+      "selected": {
+        "symbol": null,
+        "footprint": null
+      }
+    },
+    "C29936": {
+      "ms": 1754.4,
+      "convert": [],
+      "review": false,
+      "symbol": "kicad_matched",
+      "footprint": "kicad_matched",
+      "selected": {
+        "symbol": "Device:C",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric"
+      }
+    },
+    "C21190": {
+      "ms": 2441.9,
+      "convert": [],
+      "review": false,
+      "symbol": "kicad_matched",
+      "footprint": "kicad_matched",
+      "selected": {
+        "symbol": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric"
+      }
+    }
+  },
+  "fallback_conversion": {
+    "C2099": {
+      "ms": 119.1,
+      "convert": [
+        "symbol"
+      ],
+      "symbol": "lcsc-picker:LCSC_C2099",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "value": "1N4148W",
+      "fragment_chars": 2865
+    },
+    "C2132": {
+      "ms": 182.3,
+      "convert": [
+        "footprint",
+        "symbol"
+      ],
+      "symbol": "lcsc-picker:LCSC_C2132",
+      "footprint": "lcsc-picker:LCSC_C2132",
+      "value": "2SA812(RANGE:300-400)",
+      "fragment_chars": 3199
+    },
+    "C7426": {
+      "ms": 209.4,
+      "convert": [
+        "footprint",
+        "symbol"
+      ],
+      "symbol": "lcsc-picker:LCSC_C7426",
+      "footprint": "lcsc-picker:LCSC_C7426",
+      "value": "NE5532DR",
+      "fragment_chars": 4237
+    },
+    "C307616": {
+      "ms": 425.8,
+      "convert": [
+        "footprint",
+        "symbol"
+      ],
+      "symbol": "lcsc-picker:LCSC_C307616",
+      "footprint": "lcsc-picker:LCSC_C307616",
+      "value": "LQW18ANR20G00D",
+      "fragment_chars": 2789
+    },
+    "C70582": {
+      "ms": 184.6,
+      "convert": [
+        "footprint",
+        "symbol"
+      ],
+      "symbol": "lcsc-picker:LCSC_C70582",
+      "footprint": "lcsc-picker:LCSC_C70582",
+      "value": "X322525MMB4SI",
+      "fragment_chars": 3407
+    },
+    "C8545": {
+      "ms": 77.4,
+      "convert": [
+        "symbol"
+      ],
+      "symbol": "lcsc-picker:LCSC_C8545",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-3",
+      "value": "2N7002",
+      "fragment_chars": 3132
+    }
+  },
+  "warm_match": {
+    "C4109": {
+      "total": {
+        "n": 6,
+        "min": 560.6,
+        "p50": 601.8,
+        "p95": 649.0,
+        "max": 649.0
+      },
+      "phases": {
+        "setup": {
+          "n": 6,
+          "min": 4.1,
+          "p50": 4.3,
+          "p95": 5.1,
+          "max": 5.1
+        },
+        "uuid-lookup": {
+          "n": 6,
+          "min": 0.6,
+          "p50": 0.6,
+          "p95": 0.7,
+          "max": 0.7
+        },
+        "docs": {
+          "n": 6,
+          "min": 0.1,
+          "p50": 0.1,
+          "p95": 0.1,
+          "max": 0.1
+        },
+        "index-wait": {
+          "n": 6,
+          "min": 395.5,
+          "p50": 417.7,
+          "p95": 476.6,
+          "max": 476.6
+        },
+        "rank": {
+          "n": 6,
+          "min": 33.0,
+          "p50": 34.9,
+          "p95": 42.0,
+          "max": 42.0
+        },
+        "save": {
+          "n": 6,
+          "min": 2.0,
+          "p50": 2.2,
+          "p95": 2.6,
+          "max": 2.6
+        },
+        "total": {
+          "n": 6,
+          "min": 436.9,
+          "p50": 468.2,
+          "p95": 526.9,
+          "max": 526.9
+        }
+      }
+    },
+    "C2099": {
+      "total": {
+        "n": 6,
+        "min": 567.5,
+        "p50": 624.4,
+        "p95": 680.3,
+        "max": 680.3
+      },
+      "phases": {
+        "setup": {
+          "n": 6,
+          "min": 4.0,
+          "p50": 4.7,
+          "p95": 9.8,
+          "max": 9.8
+        },
+        "uuid-lookup": {
+          "n": 6,
+          "min": 0.5,
+          "p50": 0.7,
+          "p95": 1.3,
+          "max": 1.3
+        },
+        "docs": {
+          "n": 6,
+          "min": 0.1,
+          "p50": 0.1,
+          "p95": 0.3,
+          "max": 0.3
+        },
+        "index-wait": {
+          "n": 6,
+          "min": 398.5,
+          "p50": 430.1,
+          "p95": 495.5,
+          "max": 495.5
+        },
+        "rank": {
+          "n": 6,
+          "min": 39.3,
+          "p50": 45.8,
+          "p95": 53.4,
+          "max": 53.4
+        },
+        "save": {
+          "n": 6,
+          "min": 1.9,
+          "p50": 2.6,
+          "p95": 2.8,
+          "max": 2.8
+        },
+        "total": {
+          "n": 6,
+          "min": 446.5,
+          "p50": 492.7,
+          "p95": 558.9,
+          "max": 558.9
+        }
+      }
+    },
+    "C81598": {
+      "total": {
+        "n": 6,
+        "min": 557.1,
+        "p50": 601.2,
+        "p95": 860.1,
+        "max": 860.1
+      },
+      "phases": {
+        "setup": {
+          "n": 6,
+          "min": 4.2,
+          "p50": 4.8,
+          "p95": 6.8,
+          "max": 6.8
+        },
+        "uuid-lookup": {
+          "n": 6,
+          "min": 0.7,
+          "p50": 0.8,
+          "p95": 1.2,
+          "max": 1.2
+        },
+        "docs": {
+          "n": 6,
+          "min": 0.1,
+          "p50": 0.1,
+          "p95": 0.2,
+          "max": 0.2
+        },
+        "index-wait": {
+          "n": 6,
+          "min": 401.3,
+          "p50": 435.4,
+          "p95": 507.7,
+          "max": 507.7
+        },
+        "rank": {
+          "n": 6,
+          "min": 40.3,
+          "p50": 42.7,
+          "p95": 59.3,
+          "max": 59.3
+        },
+        "save": {
+          "n": 6,
+          "min": 2.1,
+          "p50": 2.3,
+          "p95": 3.2,
+          "max": 3.2
+        },
+        "total": {
+          "n": 6,
+          "min": 450.0,
+          "p50": 486.6,
+          "p95": 579.2,
+          "max": 579.2
+        }
+      }
+    },
+    "C8545": {
+      "total": {
+        "n": 6,
+        "min": 543.1,
+        "p50": 562.5,
+        "p95": 623.7,
+        "max": 623.7
+      },
+      "phases": {
+        "setup": {
+          "n": 6,
+          "min": 4.3,
+          "p50": 4.9,
+          "p95": 5.4,
+          "max": 5.4
+        },
+        "uuid-lookup": {
+          "n": 6,
+          "min": 0.7,
+          "p50": 0.7,
+          "p95": 1.2,
+          "max": 1.2
+        },
+        "docs": {
+          "n": 6,
+          "min": 0.1,
+          "p50": 0.1,
+          "p95": 0.2,
+          "max": 0.2
+        },
+        "index-wait": {
+          "n": 6,
+          "min": 405.4,
+          "p50": 423.5,
+          "p95": 451.1,
+          "max": 451.1
+        },
+        "rank": {
+          "n": 6,
+          "min": 16.6,
+          "p50": 17.5,
+          "p95": 30.8,
+          "max": 30.8
+        },
+        "save": {
+          "n": 6,
+          "min": 1.9,
+          "p50": 2.2,
+          "p95": 3.2,
+          "max": 3.2
+        },
+        "total": {
+          "n": 6,
+          "min": 432.3,
+          "p50": 448.8,
+          "p95": 490.6,
+          "max": 490.6
+        }
+      }
+    },
+    "C70582": {
+      "total": {
+        "n": 6,
+        "min": 593.7,
+        "p50": 617.0,
+        "p95": 633.3,
+        "max": 633.3
+      },
+      "phases": {
+        "setup": {
+          "n": 6,
+          "min": 4.0,
+          "p50": 4.3,
+          "p95": 7.4,
+          "max": 7.4
+        },
+        "uuid-lookup": {
+          "n": 6,
+          "min": 0.6,
+          "p50": 0.6,
+          "p95": 0.7,
+          "max": 0.7
+        },
+        "docs": {
+          "n": 6,
+          "min": 0.1,
+          "p50": 0.1,
+          "p95": 0.4,
+          "max": 0.4
+        },
+        "index-wait": {
+          "n": 6,
+          "min": 418.2,
+          "p50": 432.5,
+          "p95": 471.8,
+          "max": 471.8
+        },
+        "rank": {
+          "n": 6,
+          "min": 30.5,
+          "p50": 34.1,
+          "p95": 44.1,
+          "max": 44.1
+        },
+        "save": {
+          "n": 6,
+          "min": 2.0,
+          "p50": 2.6,
+          "p95": 3.7,
+          "max": 3.7
+        },
+        "total": {
+          "n": 6,
+          "min": 467.6,
+          "p50": 484.4,
+          "p95": 511.8,
+          "max": 511.8
+        }
+      }
+    },
+    "C7426": {
+      "total": {
+        "n": 6,
+        "min": 586.1,
+        "p50": 605.8,
+        "p95": 769.9,
+        "max": 769.9
+      },
+      "phases": {
+        "setup": {
+          "n": 6,
+          "min": 4.0,
+          "p50": 4.4,
+          "p95": 6.4,
+          "max": 6.4
+        },
+        "uuid-lookup": {
+          "n": 6,
+          "min": 0.6,
+          "p50": 0.6,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "docs": {
+          "n": 6,
+          "min": 0.1,
+          "p50": 0.2,
+          "p95": 0.3,
+          "max": 0.3
+        },
+        "index-wait": {
+          "n": 6,
+          "min": 430.4,
+          "p50": 447.7,
+          "p95": 588.7,
+          "max": 588.7
+        },
+        "rank": {
+          "n": 6,
+          "min": 26.1,
+          "p50": 30.0,
+          "p95": 42.6,
+          "max": 42.6
+        },
+        "save": {
+          "n": 6,
+          "min": 1.8,
+          "p50": 2.8,
+          "p95": 3.1,
+          "max": 3.1
+        },
+        "total": {
+          "n": 6,
+          "min": 466.1,
+          "p50": 488.2,
+          "p95": 640.9,
+          "max": 640.9
+        }
+      }
+    },
+    "C2132": {
+      "total": {
+        "n": 6,
+        "min": 533.3,
+        "p50": 558.6,
+        "p95": 631.4,
+        "max": 631.4
+      },
+      "phases": {
+        "setup": {
+          "n": 6,
+          "min": 3.8,
+          "p50": 4.2,
+          "p95": 6.0,
+          "max": 6.0
+        },
+        "uuid-lookup": {
+          "n": 6,
+          "min": 0.4,
+          "p50": 0.6,
+          "p95": 0.7,
+          "max": 0.7
+        },
+        "docs": {
+          "n": 6,
+          "min": 0.1,
+          "p50": 0.1,
+          "p95": 0.3,
+          "max": 0.3
+        },
+        "index-wait": {
+          "n": 6,
+          "min": 399.9,
+          "p50": 419.1,
+          "p95": 482.7,
+          "max": 482.7
+        },
+        "rank": {
+          "n": 6,
+          "min": 16.3,
+          "p50": 17.7,
+          "p95": 25.1,
+          "max": 25.1
+        },
+        "save": {
+          "n": 6,
+          "min": 1.9,
+          "p50": 2.3,
+          "p95": 3.2,
+          "max": 3.2
+        },
+        "total": {
+          "n": 6,
+          "min": 426.7,
+          "p50": 448.1,
+          "p95": 516.0,
+          "max": 516.0
+        }
+      }
+    },
+    "C307616": {
+      "total": {
+        "n": 6,
+        "min": 591.3,
+        "p50": 609.0,
+        "p95": 688.5,
+        "max": 688.5
+      },
+      "phases": {
+        "setup": {
+          "n": 6,
+          "min": 4.2,
+          "p50": 4.9,
+          "p95": 9.1,
+          "max": 9.1
+        },
+        "uuid-lookup": {
+          "n": 6,
+          "min": 0.6,
+          "p50": 0.8,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "docs": {
+          "n": 6,
+          "min": 0.1,
+          "p50": 0.1,
+          "p95": 0.2,
+          "max": 0.2
+        },
+        "index-wait": {
+          "n": 6,
+          "min": 415.8,
+          "p50": 423.5,
+          "p95": 494.2,
+          "max": 494.2
+        },
+        "rank": {
+          "n": 6,
+          "min": 45.0,
+          "p50": 50.0,
+          "p95": 55.7,
+          "max": 55.7
+        },
+        "save": {
+          "n": 6,
+          "min": 2.0,
+          "p50": 2.3,
+          "p95": 4.2,
+          "max": 4.2
+        },
+        "total": {
+          "n": 6,
+          "min": 472.2,
+          "p50": 485.7,
+          "p95": 559.8,
+          "max": 559.8
+        }
+      }
+    },
+    "C49326239": {
+      "total": {
+        "n": 6,
+        "min": 556.3,
+        "p50": 569.5,
+        "p95": 629.4,
+        "max": 629.4
+      },
+      "phases": {
+        "setup": {
+          "n": 6,
+          "min": 4.3,
+          "p50": 4.5,
+          "p95": 5.5,
+          "max": 5.5
+        },
+        "uuid-lookup": {
+          "n": 6,
+          "min": 0.6,
+          "p50": 0.6,
+          "p95": 1.2,
+          "max": 1.2
+        },
+        "docs": {
+          "n": 6,
+          "min": 0.1,
+          "p50": 0.1,
+          "p95": 0.2,
+          "max": 0.2
+        },
+        "index-wait": {
+          "n": 6,
+          "min": 400.7,
+          "p50": 416.9,
+          "p95": 472.3,
+          "max": 472.3
+        },
+        "rank": {
+          "n": 6,
+          "min": 28.5,
+          "p50": 31.1,
+          "p95": 40.1,
+          "max": 40.1
+        },
+        "save": {
+          "n": 6,
+          "min": 2.0,
+          "p50": 2.1,
+          "p95": 3.5,
+          "max": 3.5
+        },
+        "total": {
+          "n": 6,
+          "min": 441.3,
+          "p50": 454.2,
+          "p95": 514.4,
+          "max": 514.4
+        }
+      }
+    },
+    "C29936": {
+      "total": {
+        "n": 6,
+        "min": 562.9,
+        "p50": 566.2,
+        "p95": 622.4,
+        "max": 622.4
+      },
+      "phases": {
+        "setup": {
+          "n": 6,
+          "min": 3.8,
+          "p50": 4.3,
+          "p95": 5.3,
+          "max": 5.3
+        },
+        "uuid-lookup": {
+          "n": 6,
+          "min": 0.6,
+          "p50": 0.7,
+          "p95": 0.8,
+          "max": 0.8
+        },
+        "docs": {
+          "n": 6,
+          "min": 0.1,
+          "p50": 0.1,
+          "p95": 0.1,
+          "max": 0.1
+        },
+        "index-wait": {
+          "n": 6,
+          "min": 405.2,
+          "p50": 417.7,
+          "p95": 452.4,
+          "max": 452.4
+        },
+        "rank": {
+          "n": 6,
+          "min": 33.8,
+          "p50": 37.8,
+          "p95": 42.2,
+          "max": 42.2
+        },
+        "save": {
+          "n": 6,
+          "min": 2.0,
+          "p50": 2.2,
+          "p95": 2.6,
+          "max": 2.6
+        },
+        "total": {
+          "n": 6,
+          "min": 447.8,
+          "p50": 460.0,
+          "p95": 504.1,
+          "max": 504.1
+        }
+      }
+    },
+    "C21190": {
+      "total": {
+        "n": 6,
+        "min": 565.8,
+        "p50": 577.1,
+        "p95": 615.8,
+        "max": 615.8
+      },
+      "phases": {
+        "setup": {
+          "n": 6,
+          "min": 3.7,
+          "p50": 4.2,
+          "p95": 5.9,
+          "max": 5.9
+        },
+        "uuid-lookup": {
+          "n": 6,
+          "min": 0.6,
+          "p50": 0.7,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "docs": {
+          "n": 6,
+          "min": 0.1,
+          "p50": 0.1,
+          "p95": 0.1,
+          "max": 0.1
+        },
+        "index-wait": {
+          "n": 6,
+          "min": 404.3,
+          "p50": 417.9,
+          "p95": 442.4,
+          "max": 442.4
+        },
+        "rank": {
+          "n": 6,
+          "min": 33.0,
+          "p50": 35.9,
+          "p95": 50.5,
+          "max": 50.5
+        },
+        "save": {
+          "n": 6,
+          "min": 2.0,
+          "p50": 2.2,
+          "p95": 2.5,
+          "max": 2.5
+        },
+        "total": {
+          "n": 6,
+          "min": 449.0,
+          "p50": 463.4,
+          "p95": 490.9,
+          "max": 490.9
+        }
+      }
+    }
+  },
+  "continuous_placement": {
+    "assets": [
+      {
+        "code": "C25804",
+        "part": {
+          "lcsc": "C25804",
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+          "description": "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃",
+          "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf",
+          "first_category": "Resistors",
+          "library_type": "basic"
+        },
+        "symbol": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "value": "10k",
+        "prefix": "R"
+      },
+      {
+        "code": "C14663",
+        "part": {
+          "lcsc": "C14663",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "manufacturer": "YAGEO",
+          "description": "100nF 50V X7R ±10%",
+          "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf",
+          "first_category": "Capacitors",
+          "library_type": "basic"
+        },
+        "symbol": "Device:C",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "value": "100nF",
+        "prefix": "C"
+      },
+      {
+        "code": "C4109",
+        "part": {
+          "lcsc": "C4109",
+          "mpn": "0402WGF2001TCE",
+          "package": "0402",
+          "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+          "description": "-55℃~+155℃ 2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃",
+          "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0402WGF2001TCE_C4109.pdf",
+          "first_category": "Resistors",
+          "library_type": "basic"
+        },
+        "symbol": "Device:R",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "value": "0402WGF2001TCE",
+        "prefix": "R"
+      },
+      {
+        "code": "C2099",
+        "part": {
+          "lcsc": "C2099",
+          "mpn": "1N4148W",
+          "package": "SOD-123",
+          "manufacturer": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+          "description": "1.25V@150mA 100V 150mA 1uA@75V 2A 4ns 500mW Standalone",
+          "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_1810101111_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--1N4148W_C2099.pdf",
+          "first_category": "Diodes",
+          "library_type": "extended"
+        },
+        "symbol": "lcsc-picker:LCSC_C2099",
+        "footprint": "Diode_SMD:D_SOD-123",
+        "value": "1N4148W",
+        "prefix": "D"
+      },
+      {
+        "code": "C2132",
+        "part": {
+          "lcsc": "C2132",
+          "mpn": "2SA812(RANGE:300-400)",
+          "package": "SOT-23",
+          "manufacturer": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+          "description": "-55℃~+150℃ 1 PNP 100mA 100nA 180MHz 200mW 300mV 50V 5V 90 PNP",
+          "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081920_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2SA812-RANGE-300-400_C2132.pdf",
+          "first_category": "Transistors/Thyristors",
+          "library_type": "extended"
+        },
+        "symbol": "lcsc-picker:LCSC_C2132",
+        "footprint": "lcsc-picker:LCSC_C2132",
+        "value": "2SA812(RANGE:300-400)",
+        "prefix": "Q"
+      },
+      {
+        "code": "C7426",
+        "part": {
+          "lcsc": "C7426",
+          "mpn": "NE5532DR",
+          "package": "SOIC-8",
+          "manufacturer": "Texas Instruments",
+          "description": "-15V~15V 0℃~+70℃ 100dB 10MHz 10nA 16mA 1uA 2 38mA 500uV 5nV/√Hz@1kHz 5uV/℃ 9V/us Built-in compensation",
+          "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809301912_Texas-Instruments-NE5532DR_C7426.pdf",
+          "first_category": "Amplifiers/Comparators",
+          "library_type": "basic"
+        },
+        "symbol": "lcsc-picker:LCSC_C7426",
+        "footprint": "lcsc-picker:LCSC_C7426",
+        "value": "NE5532DR",
+        "prefix": "U"
+      },
+      {
+        "code": "C307616",
+        "part": {
+          "lcsc": "C307616",
+          "mpn": "LQW18ANR20G00D",
+          "package": "0603",
+          "manufacturer": "Murata Electronics",
+          "description": "120mA 2.4Ω 200nH Unshielded Inductor ±2%",
+          "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308111514_Murata-Electronics-LQW18ANR20G00D_C307616.pdf",
+          "first_category": "Inductors, Coils, Chokes",
+          "library_type": "extended"
+        },
+        "symbol": "lcsc-picker:LCSC_C307616",
+        "footprint": "lcsc-picker:LCSC_C307616",
+        "value": "LQW18ANR20G00D",
+        "prefix": "L"
+      },
+      {
+        "code": "C70582",
+        "part": {
+          "lcsc": "C70582",
+          "mpn": "X322525MMB4SI",
+          "package": "SMD3225-4P",
+          "manufacturer": "YXC Crystal Oscillators",
+          "description": "-40℃~+85℃ 10pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm",
+          "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X322525MMB4SI_C70582.pdf",
+          "first_category": "Crystals, Oscillators, Resonators",
+          "library_type": "extended"
+        },
+        "symbol": "lcsc-picker:LCSC_C70582",
+        "footprint": "lcsc-picker:LCSC_C70582",
+        "value": "X322525MMB4SI",
+        "prefix": "Y"
+      },
+      {
+        "code": "C8545",
+        "part": {
+          "lcsc": "C8545",
+          "mpn": "2N7002",
+          "package": "SOT-23",
+          "manufacturer": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+          "description": "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V",
+          "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--2N7002_C8545.pdf",
+          "first_category": "Transistors/Thyristors",
+          "library_type": "basic"
+        },
+        "symbol": "lcsc-picker:LCSC_C8545",
+        "footprint": "Package_TO_SOT_SMD:SOT-23-3",
+        "value": "2N7002",
+        "prefix": "Q"
+      }
+    ],
+    "placements": [
+      {
+        "i": 0,
+        "code": "C25804",
+        "ref": "R1",
+        "ms": 142.42,
+        "x": 25.4,
+        "y": 25.4,
+        "symbol": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "value": "10k",
+        "ok": true
+      },
+      {
+        "i": 1,
+        "code": "C14663",
+        "ref": "C1",
+        "ms": 133.92,
+        "x": 40.64,
+        "y": 25.4,
+        "symbol": "Device:C",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "value": "100nF",
+        "ok": true
+      },
+      {
+        "i": 2,
+        "code": "C4109",
+        "ref": "R2",
+        "ms": 122.2,
+        "x": 55.879999999999995,
+        "y": 25.4,
+        "symbol": "Device:R",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "value": "0402WGF2001TCE",
+        "ok": true
+      },
+      {
+        "i": 3,
+        "code": "C2099",
+        "ref": "D1",
+        "ms": 142.82,
+        "x": 71.12,
+        "y": 25.4,
+        "symbol": "lcsc-picker:LCSC_C2099",
+        "footprint": "Diode_SMD:D_SOD-123",
+        "value": "1N4148W",
+        "ok": true
+      },
+      {
+        "i": 4,
+        "code": "C2132",
+        "ref": "Q1",
+        "ms": 133.63,
+        "x": 86.36,
+        "y": 25.4,
+        "symbol": "lcsc-picker:LCSC_C2132",
+        "footprint": "lcsc-picker:LCSC_C2132",
+        "value": "2SA812(RANGE:300-400)",
+        "ok": true
+      },
+      {
+        "i": 5,
+        "code": "C7426",
+        "ref": "U1",
+        "ms": 131.08,
+        "x": 101.6,
+        "y": 25.4,
+        "symbol": "lcsc-picker:LCSC_C7426",
+        "footprint": "lcsc-picker:LCSC_C7426",
+        "value": "NE5532DR",
+        "ok": true
+      },
+      {
+        "i": 6,
+        "code": "C307616",
+        "ref": "L1",
+        "ms": 132.68,
+        "x": 25.4,
+        "y": 40.64,
+        "symbol": "lcsc-picker:LCSC_C307616",
+        "footprint": "lcsc-picker:LCSC_C307616",
+        "value": "LQW18ANR20G00D",
+        "ok": true
+      },
+      {
+        "i": 7,
+        "code": "C70582",
+        "ref": "Y1",
+        "ms": 128.89,
+        "x": 40.64,
+        "y": 40.64,
+        "symbol": "lcsc-picker:LCSC_C70582",
+        "footprint": "lcsc-picker:LCSC_C70582",
+        "value": "X322525MMB4SI",
+        "ok": true
+      },
+      {
+        "i": 8,
+        "code": "C8545",
+        "ref": "Q2",
+        "ms": 123.32,
+        "x": 55.879999999999995,
+        "y": 40.64,
+        "symbol": "lcsc-picker:LCSC_C8545",
+        "footprint": "Package_TO_SOT_SMD:SOT-23-3",
+        "value": "2N7002",
+        "ok": true
+      },
+      {
+        "i": 9,
+        "code": "C25804",
+        "ref": "R3",
+        "ms": 115.38,
+        "x": 71.12,
+        "y": 40.64,
+        "symbol": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "value": "10k",
+        "ok": true
+      },
+      {
+        "i": 10,
+        "code": "C14663",
+        "ref": "C2",
+        "ms": 137.2,
+        "x": 86.36,
+        "y": 40.64,
+        "symbol": "Device:C",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "value": "100nF",
+        "ok": true
+      },
+      {
+        "i": 11,
+        "code": "C4109",
+        "ref": "R4",
+        "ms": 143.08,
+        "x": 101.6,
+        "y": 40.64,
+        "symbol": "Device:R",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "value": "0402WGF2001TCE",
+        "ok": true
+      },
+      {
+        "i": 12,
+        "code": "C2099",
+        "ref": "D2",
+        "ms": 141.41,
+        "x": 25.4,
+        "y": 55.879999999999995,
+        "symbol": "lcsc-picker:LCSC_C2099",
+        "footprint": "Diode_SMD:D_SOD-123",
+        "value": "1N4148W",
+        "ok": true
+      },
+      {
+        "i": 13,
+        "code": "C2132",
+        "ref": "Q3",
+        "ms": 120.57,
+        "x": 40.64,
+        "y": 55.879999999999995,
+        "symbol": "lcsc-picker:LCSC_C2132",
+        "footprint": "lcsc-picker:LCSC_C2132",
+        "value": "2SA812(RANGE:300-400)",
+        "ok": true
+      },
+      {
+        "i": 14,
+        "code": "C7426",
+        "ref": "U2",
+        "ms": 136.4,
+        "x": 55.879999999999995,
+        "y": 55.879999999999995,
+        "symbol": "lcsc-picker:LCSC_C7426",
+        "footprint": "lcsc-picker:LCSC_C7426",
+        "value": "NE5532DR",
+        "ok": true
+      },
+      {
+        "i": 15,
+        "code": "C307616",
+        "ref": "L2",
+        "ms": 124.51,
+        "x": 71.12,
+        "y": 55.879999999999995,
+        "symbol": "lcsc-picker:LCSC_C307616",
+        "footprint": "lcsc-picker:LCSC_C307616",
+        "value": "LQW18ANR20G00D",
+        "ok": true
+      },
+      {
+        "i": 16,
+        "code": "C70582",
+        "ref": "Y2",
+        "ms": 146.78,
+        "x": 86.36,
+        "y": 55.879999999999995,
+        "symbol": "lcsc-picker:LCSC_C70582",
+        "footprint": "lcsc-picker:LCSC_C70582",
+        "value": "X322525MMB4SI",
+        "ok": true
+      },
+      {
+        "i": 17,
+        "code": "C8545",
+        "ref": "Q4",
+        "ms": 141.07,
+        "x": 101.6,
+        "y": 55.879999999999995,
+        "symbol": "lcsc-picker:LCSC_C8545",
+        "footprint": "Package_TO_SOT_SMD:SOT-23-3",
+        "value": "2N7002",
+        "ok": true
+      },
+      {
+        "i": 18,
+        "code": "C25804",
+        "ref": "R5",
+        "ms": 131.81,
+        "x": 25.4,
+        "y": 71.12,
+        "symbol": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "value": "10k",
+        "ok": true
+      },
+      {
+        "i": 19,
+        "code": "C14663",
+        "ref": "C3",
+        "ms": 143.01,
+        "x": 40.64,
+        "y": 71.12,
+        "symbol": "Device:C",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "value": "100nF",
+        "ok": true
+      },
+      {
+        "i": 20,
+        "code": "C4109",
+        "ref": "R6",
+        "ms": 122.36,
+        "x": 55.879999999999995,
+        "y": 71.12,
+        "symbol": "Device:R",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "value": "0402WGF2001TCE",
+        "ok": true
+      },
+      {
+        "i": 21,
+        "code": "C2099",
+        "ref": "D3",
+        "ms": 114.45,
+        "x": 71.12,
+        "y": 71.12,
+        "symbol": "lcsc-picker:LCSC_C2099",
+        "footprint": "Diode_SMD:D_SOD-123",
+        "value": "1N4148W",
+        "ok": true
+      },
+      {
+        "i": 22,
+        "code": "C2132",
+        "ref": "Q5",
+        "ms": 148.66,
+        "x": 86.36,
+        "y": 71.12,
+        "symbol": "lcsc-picker:LCSC_C2132",
+        "footprint": "lcsc-picker:LCSC_C2132",
+        "value": "2SA812(RANGE:300-400)",
+        "ok": true
+      },
+      {
+        "i": 23,
+        "code": "C7426",
+        "ref": "U3",
+        "ms": 146.54,
+        "x": 101.6,
+        "y": 71.12,
+        "symbol": "lcsc-picker:LCSC_C7426",
+        "footprint": "lcsc-picker:LCSC_C7426",
+        "value": "NE5532DR",
+        "ok": true
+      },
+      {
+        "i": 24,
+        "code": "C307616",
+        "ref": "L3",
+        "ms": 135.78,
+        "x": 25.4,
+        "y": 86.36,
+        "symbol": "lcsc-picker:LCSC_C307616",
+        "footprint": "lcsc-picker:LCSC_C307616",
+        "value": "LQW18ANR20G00D",
+        "ok": true
+      },
+      {
+        "i": 25,
+        "code": "C70582",
+        "ref": "Y3",
+        "ms": 140.67,
+        "x": 40.64,
+        "y": 86.36,
+        "symbol": "lcsc-picker:LCSC_C70582",
+        "footprint": "lcsc-picker:LCSC_C70582",
+        "value": "X322525MMB4SI",
+        "ok": true
+      },
+      {
+        "i": 26,
+        "code": "C8545",
+        "ref": "Q6",
+        "ms": 131.55,
+        "x": 55.879999999999995,
+        "y": 86.36,
+        "symbol": "lcsc-picker:LCSC_C8545",
+        "footprint": "Package_TO_SOT_SMD:SOT-23-3",
+        "value": "2N7002",
+        "ok": true
+      },
+      {
+        "i": 27,
+        "code": "C25804",
+        "ref": "R7",
+        "ms": 122.36,
+        "x": 71.12,
+        "y": 86.36,
+        "symbol": "Device:R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "value": "10k",
+        "ok": true
+      },
+      {
+        "i": 28,
+        "code": "C14663",
+        "ref": "C4",
+        "ms": 127.14,
+        "x": 86.36,
+        "y": 86.36,
+        "symbol": "Device:C",
+        "footprint": "Capacitor_SMD:C_0603_1608Metric",
+        "value": "100nF",
+        "ok": true
+      },
+      {
+        "i": 29,
+        "code": "C4109",
+        "ref": "R8",
+        "ms": 123.47,
+        "x": 101.6,
+        "y": 86.36,
+        "symbol": "Device:R",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "value": "0402WGF2001TCE",
+        "ok": true
+      }
+    ],
+    "library_load_ms": 3732.6,
+    "project_symbols": [
+      "lcsc-picker:LCSC_C2099",
+      "lcsc-picker:LCSC_C2132",
+      "lcsc-picker:LCSC_C307616",
+      "lcsc-picker:LCSC_C70582",
+      "lcsc-picker:LCSC_C7426",
+      "lcsc-picker:LCSC_C8545"
+    ],
+    "save_ms": 35.3,
+    "reopen_count": 30,
+    "reopen_errors": [],
+    "timing": {
+      "n": 30,
+      "min": 114.5,
+      "p50": 132.7,
+      "p95": 146.8,
+      "max": 148.7
+    },
+    "failed": 0
+  },
+  "warm_reuse_ms": {
+    "C4109": 27.89,
+    "C2099": 4.3,
+    "C2132": 3.27,
+    "C7426": 3.18,
+    "C307616": 3.2,
+    "C70582": 4.04,
+    "C8545": 3.44
+  }
+}

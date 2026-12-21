@@ -1,0 +1,30 @@
+[package]
+name = "lcsc-picker-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "lcsc-picker"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+chrono.workspace = true
+clap.workspace = true
+lcsc-api-client.workspace = true
+lcsc-assets-convert.workspace = true
+lcsc-bridge-proto.workspace = true
+lcsc-catalog.workspace = true
+lcsc-kicad-index.workspace = true
+lcsc-domain.workspace = true
+reqwest.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+zip.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

@@ -1,0 +1,22 @@
+[package]
+name = "lcsc-catalog"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bytemuck = { version = "1", features = ["derive"] }
+crc32fast = "1"
+chrono.workspace = true
+lcsc-domain.workspace = true
+memchr = "2"
+reqwest.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+zip.workspace = true
+
+tempfile.workspace = true
+

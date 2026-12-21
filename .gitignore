@@ -1,0 +1,11 @@
+/target/
+/dist/
+__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.zip
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

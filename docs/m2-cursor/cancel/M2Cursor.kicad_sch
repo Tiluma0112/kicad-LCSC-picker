@@ -1,0 +1,57 @@
+(kicad_sch
+	(version 20261130)
+	(generator "eeschema")
+	(generator_version "11.0")
+	(uuid "c3336f3c-28fc-4272-8f7e-a6b5fa8f1955")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 30 30)
+		(size 40 30)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "07881b7d-9d31-4cc0-894a-d2dd4612f7d9")
+		(property "Sheetname" "Child"
+			(at 30 29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sheetfile" "Child.kicad_sch"
+			(at 30 61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "M2Cursor"
+				(path "/c3336f3c-28fc-4272-8f7e-a6b5fa8f1955"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

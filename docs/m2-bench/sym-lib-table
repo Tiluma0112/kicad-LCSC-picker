@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "lcsc-picker")(type "KiCad")(uri "${KIPRJMOD}/lcsc-picker/symbols/lcsc-picker.kicad_sym")(options "")(descr ""))
+)

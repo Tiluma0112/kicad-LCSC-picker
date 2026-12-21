@@ -1,0 +1,17 @@
+{
+  "lcsc": "C25804",
+  "asset_kind": "symbol",
+  "asset_name": "LCSC_C25804",
+  "kicad_reference": "lcsc-picker:LCSC_C25804",
+  "source": {
+    "lcsc": "C25804",
+    "asset_kind": "symbol",
+    "source": "EasyEDA Pro",
+    "source_uuid": "1eab50de005c4ea7b3f97449e24958e7",
+    "source_title": "0603WAF1002T5E",
+    "source_updated_at": "2026-12-17 19:45:30",
+    "fetched_at": "2026-12-18T14:29:25.789761600Z",
+    "generator_version": "0.1.0",
+    "attribution": "JLCEDA/EasyEDA Official Library（嘉立创EDA/EasyEDA官方库）"
+  }
+}

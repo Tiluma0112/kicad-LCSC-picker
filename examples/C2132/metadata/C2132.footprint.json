@@ -1,0 +1,17 @@
+{
+  "lcsc": "C2132",
+  "asset_kind": "footprint",
+  "asset_name": "LCSC_C2132",
+  "kicad_reference": "lcsc-picker:LCSC_C2132",
+  "source": {
+    "lcsc": "C2132",
+    "asset_kind": "footprint",
+    "source": "EasyEDA Pro",
+    "source_uuid": "derived-C2132-classic-pad-geometry",
+    "source_title": "SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR",
+    "source_updated_at": "2026-12-18 derived for tests",
+    "fetched_at": "2026-12-18T15:32:25.483844900Z",
+    "generator_version": "0.1.0",
+    "attribution": "JLCEDA/EasyEDA Official Library（嘉立创EDA/EasyEDA官方库）"
+  }
+}

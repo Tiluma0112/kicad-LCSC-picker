@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "lcsc-picker")(type "KiCad")(uri "${KIPRJMOD}/lcsc-picker/footprints/lcsc-picker.pretty")(options "")(descr ""))
+)

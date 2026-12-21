@@ -1,0 +1,86 @@
+syntax = "proto3";
+
+package lcscpicker.bridge.v1;
+
+// Version 1 framing: 4-byte big-endian length, then this Protobuf message.
+// Field numbers are stable; never reuse a retired field number.
+message Error {
+  string code = 1;
+  string message = 2;
+  string user_message_key = 3;
+  string details_json = 4;
+  bool retryable = 5;
+}
+
+message HandshakeRequest {
+  uint32 protocol_version = 1;
+  string client_version = 2;
+  string session_token = 3;
+  repeated string capabilities = 4;
+  uint32 min_supported_version = 5;
+  string request_id = 6;
+}
+
+message HandshakeAck {
+  uint32 protocol_version = 1;
+  string host_version = 2;
+  string kicad_version = 3;
+  repeated string capabilities = 4;
+  uint32 min_supported_version = 5;
+  bool accepted = 6;
+  Error error = 7;
+  string request_id = 8;
+}
+
+message PingRequest {
+  string request_id = 1;
+  uint64 nonce = 2;
+}
+
+message PingResponse {
+  string request_id = 1;
+  uint64 nonce = 2;
+  int64 host_unix_millis = 3;
+}
+
+message CancelRequest {
+  string request_id = 1;
+  string target_request_id = 2;
+}
+
+message GetKiCadContextRequest {
+  string request_id = 1;
+}
+
+message GetKiCadContextResponse {
+  string request_id = 1;
+  string kicad_version = 2;
+  string editor = 3;
+  string project_path = 4;
+  string document_path = 5;
+  string document_uuid = 6;
+  string sheet_path = 7;
+  repeated string selected_footprints_json = 8;
+  repeated string capabilities = 9;
+  bool project_writable = 10;
+  Error error = 11;
+}
+
+message OperationResult {
+  string request_id = 1;
+  bool ok = 2;
+  Error error = 3;
+  repeated string affected_ids = 4;
+  string payload_json = 5;
+}
+
+message BridgeEvent {
+  string event_id = 1;
+  oneof body {
+    string kicad_busy = 10;
+    string token_changed = 11;
+    string board_changed = 12;
+    string shutdown_requested = 13;
+  }
+}
+

@@ -1,0 +1,17 @@
+{
+  "lcsc": "C25804",
+  "asset_kind": "footprint",
+  "asset_name": "LCSC_C25804",
+  "kicad_reference": "lcsc-picker:LCSC_C25804",
+  "source": {
+    "lcsc": "C25804",
+    "asset_kind": "footprint",
+    "source": "EasyEDA Pro",
+    "source_uuid": "b44c1b381d26462586b8a8d9fac22ec8",
+    "source_title": "R0603",
+    "source_updated_at": "2025-12-23 08:50:03",
+    "fetched_at": "2026-12-18T14:29:25.849810700Z",
+    "generator_version": "0.1.0",
+    "attribution": "JLCEDA/EasyEDA Official Library（嘉立创EDA/EasyEDA官方库）"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://go.kicad.org/api/schemas/v1",
+  "identifier": "com.lcscpicker.schematic-test",
+  "name": "LCSC Picker",
+  "description": "KiCad 11 schematic and PCB placement test",
+  "runtime": { "type": "python", "min_version": "3.10" },
+  "actions": [{
+    "identifier": "pick-symbol",
+    "name": "LCSC Picker",
+    "description": "Choose a component and place it at the cursor using native paste",
+    "entrypoint": "launch.py",
+    "scopes": ["schematic"],
+    "show-button": true,
+    "icons-light": ["picker.png"],
+    "icons-dark": ["picker.png"]
+  }, {
+    "identifier": "pcb-pick",
+    "name": "LCSC Picker PCB",
+    "description": "Paste a footprint at the cursor, update selected fields or preview a safe replacement",
+    "entrypoint": "pcb_launch.py",
+    "scopes": ["pcb"],
+    "show-button": true,
+    "icons-light": ["picker.png"],
+    "icons-dark": ["picker.png"]
+  }]
+}
