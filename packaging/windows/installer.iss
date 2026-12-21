@@ -20,10 +20,10 @@ ArchitecturesInstallIn64BitMode=x64compatible
 Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [Files]
-Source: "release-pkg\bin\lcsc-picker.exe"; DestDir: "{app}\bin"; Flags: ignoreversion
-Source: "release-pkg\bin\lcsc-picker-ui.exe"; DestDir: "{app}\bin"; Flags: ignoreversion
-Source: "release-pkg\kicad\*"; DestDir: "{app}\kicad"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "release-pkg\README.md"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\..\release-pkg\bin\lcsc-picker.exe"; DestDir: "{app}\bin"; Flags: ignoreversion
+Source: "..\..\release-pkg\bin\lcsc-picker-ui.exe"; DestDir: "{app}\bin"; Flags: ignoreversion
+Source: "..\..\release-pkg\kicad\*"; DestDir: "{app}\kicad"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "..\..\release-pkg\README.md"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
 Name: "{group}\KiCad LCSC Picker"; Filename: "{app}\bin\lcsc-picker-ui.exe"
