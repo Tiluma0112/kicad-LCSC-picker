@@ -1306,6 +1306,7 @@ impl PickerApp {
             let apply = ui
                 .add_sized([56.0, 28.0], primary(colors, "应用"))
                 .clicked();
+            let mut instant_apply = false;
             egui::ComboBox::from_id_salt("library_filter")
                 .selected_text(
                     self.view
@@ -1318,21 +1319,28 @@ impl PickerApp {
                     for value in [
                         None,
                         Some(LibraryType::Basic),
-                        Some(LibraryType::Extended),
                         Some(LibraryType::Preferred),
+                        Some(LibraryType::Extended),
                     ] {
-                        ui.selectable_value(
-                            &mut self.view.draft_library,
-                            value,
-                            library_filter_label(value),
-                        );
+                        if ui
+                            .selectable_value(
+                                &mut self.view.draft_library,
+                                value,
+                                library_filter_label(value),
+                            )
+                            .clicked()
+                        {
+                            instant_apply = true;
+                        }
                     }
                 });
-            ui.checkbox(&mut self.view.draft_in_stock, "仅有货");
+            if ui.checkbox(&mut self.view.draft_in_stock, "仅有货").changed() {
+                instant_apply = true;
+            }
             let max = price_input(ui, &mut self.view.draft_max, "最高价");
             ui.label(RichText::new("–").color(colors.muted));
             let min = price_input(ui, &mut self.view.draft_min, "最低价");
-            if apply || min || max {
+            if apply || min || max || instant_apply {
                 self.apply_filters();
             }
         });

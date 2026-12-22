@@ -1111,6 +1111,7 @@ fn draw_symbol_canvas(
     }
 
     let show_labels = sym.geometry.pins.len() <= 16;
+    let last_pin_num = sym.geometry.pins.last().map(|p| p.number.as_str());
     let warn = colors.warning;
     for pin in &sym.geometry.pins {
         let is_diff = diff_pins.contains(&normalize_pad_number(&pin.number));
@@ -1124,7 +1125,9 @@ fn draw_symbol_canvas(
         );
         painter.line_segment([start, end], pin_stroke);
         painter.circle_stroke(start, if is_diff { 3.5 } else { 2.0 }, pin_stroke);
-        if show_labels {
+        let show_this_label =
+            show_labels || is_diff || pin.number.trim() == "1" || last_pin_num == Some(pin.number.as_str());
+        if show_this_label {
             let mid = start.lerp(end, 0.45);
             painter.text(
                 mid + Vec2::new(0.0, -6.0),
@@ -1133,23 +1136,37 @@ fn draw_symbol_canvas(
                 FontId::proportional(9.0),
                 if is_diff { warn } else { colors.text },
             );
-            let name = pin.name.trim();
-            if !name.is_empty() && name != "~" && name != pin.number {
-                painter.text(
-                    end + Vec2::new((rad.cos() as f32) * 7.0, -(rad.sin() as f32) * 6.0),
-                    Align2::CENTER_CENTER,
-                    name,
-                    FontId::proportional(8.5),
-                    if is_diff { warn } else { colors.muted },
-                );
+            if show_labels {
+                let name = pin.name.trim();
+                if !name.is_empty() && name != "~" && name != pin.number {
+                    painter.text(
+                        end + Vec2::new((rad.cos() as f32) * 7.0, -(rad.sin() as f32) * 6.0),
+                        Align2::CENTER_CENTER,
+                        name,
+                        FontId::proportional(8.5),
+                        if is_diff { warn } else { colors.muted },
+                    );
+                }
             }
         }
     }
+    let unit_count = sym
+        .geometry
+        .pins
+        .iter()
+        .filter_map(|p| p.unit)
+        .collect::<BTreeSet<_>>()
+        .len();
+    let unit_note = if unit_count > 1 {
+        format!(" · {unit_count} 单元")
+    } else {
+        String::new()
+    };
     painter.text(
         rect.left_bottom() + Vec2::new(5.0, -3.0),
         Align2::LEFT_BOTTOM,
         format!(
-            "{} · {} 脚",
+            "{}{unit_note} · {} 脚",
             if sym.is_native { "原生" } else { "目标" },
             sym.geometry.pins.len()
         ),
@@ -1251,6 +1268,9 @@ fn draw_footprint_canvas(
     }
 
     let show_numbers = fp.pads.len() <= 24;
+    let last_pad_num = fp.pads.last().map(|p| p.number.trim());
+    let hover_pos = ui.input(|i| i.pointer.hover_pos()).filter(|p| rect.contains(*p));
+    let mut hovered_pad_tip: Option<String> = None;
     let warn = colors.warning;
     for pad in &fp.pads {
         let center = to_screen(pad.x_mm, pad.y_mm);
@@ -1320,7 +1340,11 @@ fn draw_footprint_canvas(
             // Distinct pin-1 silkscreen indicator dot at top-left corner of pad 1.
             painter.circle_filled(pad_rect.left_top() + Vec2::new(-3.5, -3.5), 2.3, colors.pin_one);
         }
-        if show_numbers && !pad.number.trim().is_empty() {
+        let show_this_num = show_numbers
+            || is_pin1
+            || is_diff
+            || last_pad_num == Some(pad.number.trim());
+        if show_this_num && !pad.number.trim().is_empty() {
             painter.text(
                 center,
                 Align2::CENTER_CENTER,
@@ -1329,6 +1353,25 @@ fn draw_footprint_canvas(
                 colors.pad_number,
             );
         }
+        if hover_pos.is_some_and(|p| pad_rect.expand(3.0).contains(p)) {
+            let kind = if is_th { "通孔" } else { "表贴" };
+            let hole_info = match (pad.hole_diameter_mm, pad.hole_slot_mm) {
+                (Some(d), Some(l)) if l > 0.0 => format!(" · 槽孔 {d:.2}×{l:.2}mm"),
+                (Some(d), _) if is_th => format!(" · 钻孔 Ø{d:.2}mm"),
+                _ => String::new(),
+            };
+            hovered_pad_tip = Some(format!(
+                "焊盘 {} · {kind} · {:.2}×{:.2}mm{hole_info}",
+                pad.number.trim(),
+                pad.width_mm,
+                pad.height_mm
+            ));
+        }
+    }
+    if let Some(tip) = hovered_pad_tip {
+        egui::show_tooltip_at_pointer(ui.ctx(), ui.layer_id(), egui::Id::new("fp_pad_tip"), |ui| {
+            ui.label(RichText::new(tip).size(11.0));
+        });
     }
     // Compact dimension annotations along top edge.
     let dim_stroke = Stroke::new(0.8, Color32::from_rgb(160, 178, 200));
