@@ -47,10 +47,31 @@ impl Default for EmbeddedModel3d {
 }
 
 #[derive(Debug, Clone, PartialEq)]
+pub struct FpCircle {
+    pub center_mm: (f64, f64),
+    /// Point on the circle circumference (KiCad `fp_circle` `(end x y)`).
+    pub end_mm: (f64, f64),
+    pub width_mm: f64,
+    pub kicad_layer: String,
+    pub filled: bool,
+}
+
+#[derive(Debug, Clone, PartialEq)]
+pub struct FpArc {
+    pub start_mm: (f64, f64),
+    pub mid_mm: (f64, f64),
+    pub end_mm: (f64, f64),
+    pub width_mm: f64,
+    pub kicad_layer: String,
+}
+
+#[derive(Debug, Clone, PartialEq)]
 pub struct FootprintDocument {
     pub title: String,
     pub geometry: FootprintGeometry,
     pub segments: Vec<GraphicSegment>,
+    pub circles: Vec<FpCircle>,
+    pub arcs: Vec<FpArc>,
     pub designator: Option<String>,
     pub source_attributes: Vec<(String, String)>,
     pub model_3d: Option<EmbeddedModel3d>,
@@ -183,6 +204,8 @@ pub fn parse_footprint_document(
     }
     let mut pads = Vec::new();
     let mut segments = Vec::new();
+    let mut circles = Vec::new();
+    let mut arcs = Vec::new();
     let mut designator = None;
     let mut source_attributes = Vec::new();
     let mut model_3d: Option<EmbeddedModel3d> = None;
@@ -305,7 +328,36 @@ pub fn parse_footprint_document(
                     let Some(points_value) = array.get(6).and_then(Value::as_array) else {
                         continue;
                     };
-                    segments.extend(expand_footprint_poly(points_value, width_mm, layer));
+                    parse_footprint_poly_primitives(
+                        points_value,
+                        width_mm,
+                        layer,
+                        false,
+                        &mut segments,
+                        &mut circles,
+                        &mut arcs,
+                    );
+                }
+            }
+            "FILL" => {
+                let code = i32_at(array, 4).unwrap_or(0);
+                if let Some(layer) = layer_name(code) {
+                    let width_mm = mil_to_mm(f64_at(array, 5).unwrap_or(0.0).abs()).max(0.05);
+                    if let Some(path_value) = array
+                        .get(6)
+                        .and_then(Value::as_array)
+                        .or_else(|| array.get(5).and_then(Value::as_array))
+                    {
+                        parse_footprint_poly_primitives(
+                            path_value,
+                            width_mm,
+                            layer,
+                            true,
+                            &mut segments,
+                            &mut circles,
+                            &mut arcs,
+                        );
+                    }
                 }
             }
             "ATTR" => {
@@ -360,6 +412,8 @@ pub fn parse_footprint_document(
         title: display_title.to_owned(),
         geometry,
         segments,
+        circles,
+        arcs,
         designator,
         source_attributes,
         model_3d,
@@ -399,15 +453,17 @@ fn parse_unit_index(raw: &str) -> Option<u32> {
     None
 }
 
-/// Expand an EasyEDA Pro FOOTPRINT `POLY` path array into line segments.
-///
-/// EasyEDA Pro encodes circles, arcs, rectangles, and polylines inline inside
-/// the same array (e.g. `["CIRCLE", cx, cy, r]` or
-/// `[x1, y1, "ARC", sweep_deg, x2, y2, ...]`).  Flattening those numbers as
-/// plain `(x, y)` pairs misinterprets sweep angles like `180` as mil
-/// coordinates and draws giant stray triangles on `F.SilkS`.
-fn expand_footprint_poly(raw: &[Value], width_mm: f64, layer: &str) -> Vec<GraphicSegment> {
-    let mut out = Vec::new();
+/// Parse an EasyEDA Pro FOOTPRINT `POLY` / `FILL` path array into native KiCad
+/// primitives: straight segments (`fp_line`), circles (`fp_circle`), and arcs (`fp_arc`).
+fn parse_footprint_poly_primitives(
+    raw: &[Value],
+    width_mm: f64,
+    layer: &str,
+    filled: bool,
+    segments: &mut Vec<GraphicSegment>,
+    circles: &mut Vec<FpCircle>,
+    arcs: &mut Vec<FpArc>,
+) {
     let push_seg = |out: &mut Vec<GraphicSegment>, a: (f64, f64), b: (f64, f64)| {
         if (a.0 - b.0).abs() > 1e-6 || (a.1 - b.1).abs() > 1e-6 {
             out.push(GraphicSegment {
@@ -418,66 +474,64 @@ fn expand_footprint_poly(raw: &[Value], width_mm: f64, layer: &str) -> Vec<Graph
             });
         }
     };
-    let push_circle = |out: &mut Vec<GraphicSegment>, cx: f64, cy: f64, r: f64| {
+    let push_circle = |out: &mut Vec<FpCircle>, cx: f64, cy: f64, r: f64| {
         let r = r.abs();
         if !r.is_finite() || r <= 1e-6 {
             return;
         }
-        let steps = 16;
-        let mut prev = (cx + r, cy);
-        for step in 1..=steps {
-            let angle = std::f64::consts::TAU * (step as f64 / steps as f64);
-            let next = (cx + r * angle.cos(), cy + r * angle.sin());
-            push_seg(out, prev, next);
-            prev = next;
-        }
+        out.push(FpCircle {
+            center_mm: (mil_to_mm(cx), -mil_to_mm(cy)),
+            end_mm: (mil_to_mm(cx + r), -mil_to_mm(cy)),
+            width_mm,
+            kicad_layer: layer.to_owned(),
+            filled,
+        });
     };
-    let push_arc =
-        |out: &mut Vec<GraphicSegment>, start: (f64, f64), sweep_deg: f64, end: (f64, f64)| {
-            if !sweep_deg.is_finite() || sweep_deg.abs() < 1e-3 {
-                push_seg(out, start, end);
-                return;
-            }
-            let dx = end.0 - start.0;
-            let dy = end.1 - start.1;
-            let chord = (dx * dx + dy * dy).sqrt();
-            if chord <= 1e-6 {
-                return;
-            }
-            let sweep_rad = sweep_deg.to_radians();
-            let half = sweep_rad * 0.5;
-            let sin_half = half.sin().abs();
-            if sin_half <= 1e-6 {
-                push_seg(out, start, end);
-                return;
-            }
-            let radius = chord / (2.0 * sin_half);
-            let mx = (start.0 + end.0) * 0.5;
-            let my = (start.1 + end.1) * 0.5;
-            let dist = (radius * radius - (chord * 0.5).powi(2)).max(0.0).sqrt();
-            let sign = if sweep_rad >= 0.0 { 1.0 } else { -1.0 };
-            let nx = -dy / chord * sign;
-            let ny = dx / chord * sign;
-            let (cx, cy) = if sweep_deg.abs() <= 180.0 {
-                (mx + nx * dist, my + ny * dist)
-            } else {
-                (mx - nx * dist, my - ny * dist)
-            };
-            let start_angle = (start.1 - cy).atan2(start.0 - cx);
-            let steps = ((sweep_deg.abs() / 22.5).ceil() as usize).clamp(4, 32);
-            let mut prev = start;
-            for step in 1..=steps {
-                let frac = step as f64 / steps as f64;
-                let angle = start_angle + sweep_rad * frac;
-                let next = if step == steps {
-                    end
-                } else {
-                    (cx + radius * angle.cos(), cy + radius * angle.sin())
-                };
-                push_seg(out, prev, next);
-                prev = next;
-            }
+    let push_arc = |out: &mut Vec<FpArc>,
+                    segs: &mut Vec<GraphicSegment>,
+                    start: (f64, f64),
+                    sweep_deg: f64,
+                    end: (f64, f64)| {
+        if !sweep_deg.is_finite() || sweep_deg.abs() < 1e-3 {
+            push_seg(segs, start, end);
+            return;
+        }
+        let dx = end.0 - start.0;
+        let dy = end.1 - start.1;
+        let chord = (dx * dx + dy * dy).sqrt();
+        if chord <= 1e-6 {
+            return;
+        }
+        let sweep_rad = sweep_deg.to_radians();
+        let half = sweep_rad * 0.5;
+        let sin_half = half.sin().abs();
+        if sin_half <= 1e-6 {
+            push_seg(segs, start, end);
+            return;
+        }
+        let radius = chord / (2.0 * sin_half);
+        let mx = (start.0 + end.0) * 0.5;
+        let my = (start.1 + end.1) * 0.5;
+        let dist = (radius * radius - (chord * 0.5).powi(2)).max(0.0).sqrt();
+        let sign = if sweep_rad >= 0.0 { 1.0 } else { -1.0 };
+        let nx = -dy / chord * sign;
+        let ny = dx / chord * sign;
+        let (cx, cy) = if sweep_deg.abs() <= 180.0 {
+            (mx + nx * dist, my + ny * dist)
+        } else {
+            (mx - nx * dist, my - ny * dist)
         };
+        let start_angle = (start.1 - cy).atan2(start.0 - cx);
+        let mid_angle = start_angle + sweep_rad * 0.5;
+        let mid = (cx + radius * mid_angle.cos(), cy + radius * mid_angle.sin());
+        out.push(FpArc {
+            start_mm: (mil_to_mm(start.0), -mil_to_mm(start.1)),
+            mid_mm: (mil_to_mm(mid.0), -mil_to_mm(mid.1)),
+            end_mm: (mil_to_mm(end.0), -mil_to_mm(end.1)),
+            width_mm,
+            kicad_layer: layer.to_owned(),
+        });
+    };
 
     if let Some(cmd) = raw.first().and_then(Value::as_str) {
         match cmd.to_ascii_uppercase().as_str() {
@@ -487,9 +541,9 @@ fn expand_footprint_poly(raw: &[Value], width_mm: f64, layer: &str) -> Vec<Graph
                     raw.get(2).and_then(Value::as_f64),
                     raw.get(3).and_then(Value::as_f64),
                 ) {
-                    push_circle(&mut out, cx, cy, r);
+                    push_circle(circles, cx, cy, r);
                 }
-                return out;
+                return;
             }
             "R" => {
                 if let (Some(x), Some(y), Some(w), Some(h)) = (
@@ -502,12 +556,12 @@ fn expand_footprint_poly(raw: &[Value], width_mm: f64, layer: &str) -> Vec<Graph
                     let p1 = (x + w, y);
                     let p2 = (x + w, y - h);
                     let p3 = (x, y - h);
-                    push_seg(&mut out, p0, p1);
-                    push_seg(&mut out, p1, p2);
-                    push_seg(&mut out, p2, p3);
-                    push_seg(&mut out, p3, p0);
+                    push_seg(segments, p0, p1);
+                    push_seg(segments, p1, p2);
+                    push_seg(segments, p2, p3);
+                    push_seg(segments, p3, p0);
                 }
-                return out;
+                return;
             }
             _ => {}
         }
@@ -531,7 +585,7 @@ fn expand_footprint_poly(raw: &[Value], width_mm: f64, layer: &str) -> Vec<Graph
                         raw.get(i + 2).and_then(Value::as_f64),
                         raw.get(i + 3).and_then(Value::as_f64),
                     ) {
-                        push_arc(&mut out, start, deg, (ex, ey));
+                        push_arc(arcs, segments, start, deg, (ex, ey));
                         current = Some((ex, ey));
                         i += 4;
                         continue;
@@ -548,7 +602,7 @@ fn expand_footprint_poly(raw: &[Value], width_mm: f64, layer: &str) -> Vec<Graph
             let next = (x, y);
             if mode == "L" {
                 if let Some(prev) = current {
-                    push_seg(&mut out, prev, next);
+                    push_seg(segments, prev, next);
                 }
             }
             current = Some(next);
@@ -557,7 +611,6 @@ fn expand_footprint_poly(raw: &[Value], width_mm: f64, layer: &str) -> Vec<Graph
             break;
         }
     }
-    out
 }
 
 fn parse_point_list(raw: &[Value]) -> Vec<(f64, f64)> {
@@ -1011,15 +1064,24 @@ mod tests {
     }
 
     #[test]
-    fn poly_arc_and_circle_commands_never_corrupt_silkscreen() {
+    fn poly_arc_and_circle_commands_emit_native_primitives() {
         let arc_raw: Vec<Value> = serde_json::from_value(json!([
             -59.995, -90.0, "ARC", 180.0, -69.995, -90.0, "ARC", 180.0, -59.995, -90.0
         ]))
         .unwrap();
-        let arc_segs = expand_footprint_poly(&arc_raw, 0.15, "F.SilkS");
-        assert!(!arc_segs.is_empty());
-        for seg in &arc_segs {
-            for (x, y) in [seg.from_mm, seg.to_mm] {
+        let (mut segs, mut circles, mut arcs) = (Vec::new(), Vec::new(), Vec::new());
+        parse_footprint_poly_primitives(
+            &arc_raw,
+            0.15,
+            "F.SilkS",
+            false,
+            &mut segs,
+            &mut circles,
+            &mut arcs,
+        );
+        assert_eq!(arcs.len(), 2);
+        for arc in &arcs {
+            for (x, y) in [arc.start_mm, arc.mid_mm, arc.end_mm] {
                 assert!(x.abs() < 2.5, "stray x={x}");
                 assert!(y.abs() < 3.0, "stray y={y}");
             }
@@ -1027,7 +1089,17 @@ mod tests {
 
         let circle_raw: Vec<Value> =
             serde_json::from_value(json!(["CIRCLE", -98.75, 49.21, 3.937])).unwrap();
-        let circle_segs = expand_footprint_poly(&circle_raw, 0.15, "F.SilkS");
-        assert_eq!(circle_segs.len(), 16);
+        let (mut segs2, mut circles2, mut arcs2) = (Vec::new(), Vec::new(), Vec::new());
+        parse_footprint_poly_primitives(
+            &circle_raw,
+            0.15,
+            "F.SilkS",
+            true,
+            &mut segs2,
+            &mut circles2,
+            &mut arcs2,
+        );
+        assert_eq!(circles2.len(), 1);
+        assert!(circles2[0].filled);
     }
 }

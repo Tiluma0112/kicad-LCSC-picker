@@ -157,6 +157,10 @@ enum Command {
         /// Explicitly decline all native candidates for this asset.
         #[arg(long)]
         decline_native: bool,
+        /// Fetch and archive EasyEDA 3D model (.step/.wrl) into project 3dmodels/
+        /// and link it inside the generated .kicad_mod (non-blocking if unavailable).
+        #[arg(long)]
+        with_3d: bool,
     },
     /// Show persisted native bindings.
     Mappings,
@@ -166,6 +170,7 @@ enum Command {
 enum KindArg {
     Symbol,
     Footprint,
+    Model3d,
 }
 
 impl From<KindArg> for AssetKind {
@@ -173,6 +178,7 @@ impl From<KindArg> for AssetKind {
         match value {
             KindArg::Symbol => AssetKind::Symbol,
             KindArg::Footprint => AssetKind::Footprint,
+            KindArg::Model3d => AssetKind::Model3d,
         }
     }
 }
@@ -430,6 +436,7 @@ fn dispatch(cli: Cli, paths: AppPaths, session: &mut MatchSession) -> Result<()>
             doc_file,
             project_dir,
             decline_native,
+            with_3d,
         } => cmd_fallback(
             &paths,
             cli.offline,
@@ -438,6 +445,7 @@ fn dispatch(cli: Cli, paths: AppPaths, session: &mut MatchSession) -> Result<()>
             doc_file.as_deref(),
             project_dir.as_deref(),
             decline_native,
+            with_3d,
         ),
         Command::Mappings => cmd_mappings(&paths),
     }
@@ -1374,6 +1382,7 @@ fn cmd_fallback(
     doc_file: Option<&Path>,
     project_dir: Option<&Path>,
     decline_native: bool,
+    with_3d: bool,
 ) -> Result<()> {
     let total_started = Instant::now();
     let mut mark = Instant::now();
@@ -1492,7 +1501,8 @@ fn cmd_fallback(
         AssetKind::Footprint => {
             let mut converted =
                 build_footprint(&doc, &fields, Utc::now()).map_err(|error| anyhow!(error))?;
-            // Automatically link an already-archived project 3D model if present.
+            // Automatically link an already-archived project 3D model, or fetch on
+            // demand when `--with-3d` is requested (strictly non-blocking).
             let existing_model_uri = ["step", "stp", "wrl"].iter().find_map(|ext| {
                 let p = assets.model_path(&fields.lcsc, ext).ok()?;
                 p.is_file().then(|| {
@@ -1502,7 +1512,19 @@ fn cmd_fallback(
                     )
                 })
             });
-            if let Some(uri) = existing_model_uri.as_deref() {
+            let model_uri = existing_model_uri.or_else(|| {
+                if with_3d {
+                    try_fetch_and_install_model_3d(
+                        &assets,
+                        &fields.lcsc,
+                        doc.model_3d_uri.as_deref(),
+                        offline,
+                    )
+                } else {
+                    None
+                }
+            });
+            if let Some(uri) = model_uri.as_deref() {
                 if let Ok(parsed) = parse_footprint_document(&doc.data_str, &doc.display_title) {
                     if let Ok(src) =
                         emit_footprint_with_model(&converted.name, &parsed, &fields, Some(uri))
@@ -1514,7 +1536,7 @@ fn cmd_fallback(
             let outcome = assets
                 .install_footprint(&converted)
                 .map_err(|error| anyhow!(error))?;
-            let model_note = if let Some(uri) = existing_model_uri {
+            let model_note = if let Some(uri) = model_uri {
                 format!("（已关联 3D 模型 {uri}）")
             } else {
                 String::new()
@@ -1527,49 +1549,15 @@ fn cmd_fallback(
             )
         }
         AssetKind::Model3d => {
-            let Some(uri) = doc.model_3d_uri.as_deref().filter(|s| !s.trim().is_empty()) else {
-                println!("3D 模型缺失（不阻塞符号/封装放置）：{}", doc.display_title);
+            let Some(kicad_uri) = try_fetch_and_install_model_3d(
+                &assets,
+                &fields.lcsc,
+                doc.model_3d_uri.as_deref(),
+                offline,
+            ) else {
                 return Ok(());
             };
-            if offline {
-                println!("离线模式跳过 3D 模型下载（不阻塞符号/封装放置）：{uri}");
-                return Ok(());
-            }
-            let ext = uri
-                .rsplit('.')
-                .next()
-                .map(|s| s.split('?').next().unwrap_or(s).to_ascii_lowercase())
-                .filter(|e| matches!(e.as_str(), "step" | "stp" | "wrl"))
-                .unwrap_or_else(|| "step".to_owned());
-            let transport = ReqwestTransport::new(std::time::Duration::from_secs(30), 20 * 1024 * 1024)
-                .map_err(|error| anyhow!(error))?;
-            let request = lcsc_api_client::HttpRequest::get(uri);
-            match lcsc_api_client::HttpTransport::send(&transport, &request) {
-                Ok(resp) if (200..300).contains(&resp.status) => {
-                    match assets.install_model_3d(&fields.lcsc, &ext, &resp.body) {
-                        Ok((disk_path, kicad_uri, outcome)) => format!(
-                            "3D 模型 {}（{outcome:?}）→ {} ({kicad_uri})",
-                            fields.lcsc,
-                            disk_path.display()
-                        ),
-                        Err(error) => {
-                            println!("3D 模型校验未通过（不阻塞符号/封装放置）：{error}");
-                            return Ok(());
-                        }
-                    }
-                }
-                Ok(resp) => {
-                    println!(
-                        "3D 模型下载返回 HTTP {}（不阻塞符号/封装放置）",
-                        resp.status
-                    );
-                    return Ok(());
-                }
-                Err(error) => {
-                    println!("3D 模型下载失败（不阻塞符号/封装放置）：{error}");
-                    return Ok(());
-                }
-            }
+            format!("3D 模型 {} → {kicad_uri}", fields.lcsc)
         }
     };
     timing("convert-install", mark);
@@ -1591,6 +1579,55 @@ fn cmd_fallback(
     );
     timing("total", total_started);
     Ok(())
+}
+
+fn try_fetch_and_install_model_3d(
+    assets: &ProjectAssets,
+    lcsc: &str,
+    model_url: Option<&str>,
+    offline: bool,
+) -> Option<String> {
+    let Some(uri) = model_url.filter(|s| !s.trim().is_empty()) else {
+        eprintln!("3D 模型缺失（不阻塞符号/封装放置）：{lcsc}");
+        return None;
+    };
+    if offline {
+        eprintln!("离线模式跳过 3D 模型下载（不阻塞符号/封装放置）：{uri}");
+        return None;
+    }
+    let ext = uri
+        .rsplit('.')
+        .next()
+        .map(|s| s.split('?').next().unwrap_or(s).to_ascii_lowercase())
+        .filter(|e| matches!(e.as_str(), "step" | "stp" | "wrl"))
+        .unwrap_or_else(|| "step".to_owned());
+    let transport = match ReqwestTransport::new(std::time::Duration::from_secs(30), 20 * 1024 * 1024) {
+        Ok(t) => t,
+        Err(error) => {
+            eprintln!("3D 下载客户端初始化失败（不阻塞）：{error}");
+            return None;
+        }
+    };
+    let request = lcsc_api_client::HttpRequest::get(uri);
+    match lcsc_api_client::HttpTransport::send(&transport, &request) {
+        Ok(resp) if (200..300).contains(&resp.status) => {
+            match assets.install_model_3d(lcsc, &ext, &resp.body) {
+                Ok((_disk_path, kicad_uri, _outcome)) => Some(kicad_uri),
+                Err(error) => {
+                    eprintln!("3D 模型校验未通过（不阻塞符号/封装放置）：{error}");
+                    None
+                }
+            }
+        }
+        Ok(resp) => {
+            eprintln!("3D 模型下载返回 HTTP {}（不阻塞符号/封装放置）", resp.status);
+            None
+        }
+        Err(error) => {
+            eprintln!("3D 模型下载失败（不阻塞符号/封装放置）：{error}");
+            None
+        }
+    }
 }
 
 fn make_asset_fields(

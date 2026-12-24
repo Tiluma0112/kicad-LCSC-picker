@@ -206,6 +206,23 @@ pub fn emit_footprint_with_model(
         min_y = min_y.min(segment.from_mm.1).min(segment.to_mm.1);
         max_y = max_y.max(segment.from_mm.1).max(segment.to_mm.1);
     }
+    for circle in &parsed.circles {
+        let r = ((circle.end_mm.0 - circle.center_mm.0).powi(2)
+            + (circle.end_mm.1 - circle.center_mm.1).powi(2))
+        .sqrt();
+        min_x = min_x.min(circle.center_mm.0 - r);
+        max_x = max_x.max(circle.center_mm.0 + r);
+        min_y = min_y.min(circle.center_mm.1 - r);
+        max_y = max_y.max(circle.center_mm.1 + r);
+    }
+    for arc in &parsed.arcs {
+        for pt in [arc.start_mm, arc.mid_mm, arc.end_mm] {
+            min_x = min_x.min(pt.0);
+            max_x = max_x.max(pt.0);
+            min_y = min_y.min(pt.1);
+            max_y = max_y.max(pt.1);
+        }
+    }
     let ref_y = min_y - 1.0;
     let value_y = max_y + 1.0;
     out.push_str(&format!(
@@ -234,6 +251,31 @@ pub fn emit_footprint_with_model(
             number(segment.to_mm.1),
             number(segment.width_mm),
             quote(&segment.kicad_layer)
+        ));
+    }
+    for circle in &parsed.circles {
+        let fill = if circle.filled { "solid" } else { "none" };
+        out.push_str(&format!(
+            "  (fp_circle (center {} {}) (end {} {}) (stroke (width {}) (type solid)) (fill {fill}) (layer {}))\n",
+            number(circle.center_mm.0),
+            number(circle.center_mm.1),
+            number(circle.end_mm.0),
+            number(circle.end_mm.1),
+            number(circle.width_mm),
+            quote(&circle.kicad_layer)
+        ));
+    }
+    for arc in &parsed.arcs {
+        out.push_str(&format!(
+            "  (fp_arc (start {} {}) (mid {} {}) (end {} {}) (stroke (width {}) (type solid)) (layer {}))\n",
+            number(arc.start_mm.0),
+            number(arc.start_mm.1),
+            number(arc.mid_mm.0),
+            number(arc.mid_mm.1),
+            number(arc.end_mm.0),
+            number(arc.end_mm.1),
+            number(arc.width_mm),
+            quote(&arc.kicad_layer)
         ));
     }
     // Courtyard derived from all pads and mapped outlines.
@@ -862,5 +904,39 @@ mod tests {
         assert_eq!(parsed.geometry.pads.len(), 40);
         let text = emit_footprint("LCSC_FPC40", &parsed, &fields()).unwrap();
         assert_eq!(text.matches("(pad ").count(), 40);
+    }
+
+    #[test]
+    fn emits_native_fp_circle_fill_and_fp_arc_primitives() {
+        let data = [
+            r#"["DOCTYPE","FOOTPRINT","1.8"]"#.to_owned(),
+            serde_json::json!([
+                "PAD", "e1", 0, "", 1, "1", -50, 0, 0, null, ["RECT", 40, 40, 0], []
+            ])
+            .to_string(),
+            serde_json::json!([
+                "POLY", "g1", 0, "", 3, 6, ["CIRCLE", 0, 0, 40]
+            ])
+            .to_string(),
+            serde_json::json!([
+                "FILL", "g2", 0, "", 3, 0, ["CIRCLE", -80, -40, 6]
+            ])
+            .to_string(),
+            serde_json::json!([
+                "POLY", "g3", 0, "", 3, 6, [-20, 40, "ARC", 180, 20, 40]
+            ])
+            .to_string(),
+        ]
+        .join("\n");
+        let parsed = parse_footprint_document(&data, "NATIVE_GFX").unwrap();
+        let text = emit_footprint("LCSC_GFX", &parsed, &fields()).unwrap();
+        assert!(text.contains("(fp_circle (center 0 0) (end 1.016 0)"), "{text}");
+        assert!(text.contains("(fill none)"), "{text}");
+        assert!(text.contains("(fill solid)"), "{text}");
+        assert!(text.contains("(fp_arc (start "), "{text}");
+        assert_eq!(
+            text.bytes().filter(|b| *b == b'(').count(),
+            text.bytes().filter(|b| *b == b')').count()
+        );
     }
 }

@@ -8,7 +8,8 @@ pub mod install;
 
 pub use easyeda::{
     parse_footprint_document, parse_symbol_document, ConductiveGraphic, EmbeddedModel3d,
-    FootprintDocument, GraphicSegment, SymbolArc, SymbolCircle, SymbolDocument, SymbolPolyline,
+    FootprintDocument, FpArc, FpCircle, GraphicSegment, SymbolArc, SymbolCircle, SymbolDocument,
+    SymbolPolyline,
 };
 pub use emit::{
     build_footprint, build_symbol, emit_footprint, emit_footprint_with_model,

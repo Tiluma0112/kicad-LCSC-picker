@@ -151,6 +151,10 @@ pub enum PackageFamily {
     QuadFlatNoLead,
     QuadFlat,
     GridArray,
+    Dip,
+    Sip,
+    ToThroughHole,
+    PinHeader,
     #[default]
     Other,
 }
@@ -460,6 +464,85 @@ fn parse_molded_diode(tokens: &[String], geometry_pins: usize) -> Option<&'stati
     None
 }
 
+fn parse_through_hole_family(
+    tokens: &[String],
+    geometry_pins: usize,
+) -> Option<(PackageFamily, &'static str, Option<u32>)> {
+    if geometry_pins == 0 {
+        return None;
+    }
+    for (idx, token) in tokens.iter().enumerate() {
+        let t = token.as_str();
+        if t == "DIP" || t == "PDIP" || t == "CDIP" {
+            let pins = tokens
+                .get(idx + 1)
+                .and_then(|next| next.parse::<u32>().ok())
+                .filter(|&n| n >= 2 && n as usize == geometry_pins)
+                .or(Some(geometry_pins as u32));
+            return Some((PackageFamily::Dip, "DIP", pins));
+        }
+        if t.starts_with("DIP") && t.len() > 3 {
+            if let Some(n) = parse_leading_number(&t[3..]).map(|v| v as u32) {
+                if n >= 2 && n as usize == geometry_pins {
+                    return Some((PackageFamily::Dip, "DIP", Some(n)));
+                }
+            }
+        }
+        if t == "SIP" {
+            let pins = tokens
+                .get(idx + 1)
+                .and_then(|next| next.parse::<u32>().ok())
+                .filter(|&n| n >= 2 && n as usize == geometry_pins)
+                .or(Some(geometry_pins as u32));
+            return Some((PackageFamily::Sip, "SIP", pins));
+        }
+        if t == "TO" {
+            match tokens.get(idx + 1).map(String::as_str) {
+                Some("92") if geometry_pins == 3 => {
+                    return Some((PackageFamily::ToThroughHole, "TO-92", Some(3)));
+                }
+                Some("220") if matches!(geometry_pins, 2 | 3 | 5 | 7) => {
+                    return Some((
+                        PackageFamily::ToThroughHole,
+                        "TO-220",
+                        Some(geometry_pins as u32),
+                    ));
+                }
+                Some("247") if matches!(geometry_pins, 2 | 3 | 4) => {
+                    return Some((
+                        PackageFamily::ToThroughHole,
+                        "TO-247",
+                        Some(geometry_pins as u32),
+                    ));
+                }
+                _ => {}
+            }
+        }
+        if t.starts_with("TO92") && geometry_pins == 3 {
+            return Some((PackageFamily::ToThroughHole, "TO-92", Some(3)));
+        }
+        if t.starts_with("TO220") && matches!(geometry_pins, 2 | 3 | 5 | 7) {
+            return Some((
+                PackageFamily::ToThroughHole,
+                "TO-220",
+                Some(geometry_pins as u32),
+            ));
+        }
+        if t == "PINHEADER"
+            || (t == "PIN" && tokens.get(idx + 1).map(String::as_str) == Some("HEADER"))
+            || t == "HDR"
+            || t == "HEADER"
+        {
+            return Some((
+                PackageFamily::PinHeader,
+                "PinHeader",
+                Some(geometry_pins as u32),
+            ));
+        }
+    }
+    None
+}
+
 fn parse_body_size_mm(raw: &str) -> Option<(f64, f64)> {
     let upper = raw.to_ascii_uppercase();
     // KiCad style: 3x3mm, 3.9x4.9mm, 7x7mm
@@ -639,7 +722,18 @@ impl PackageIdentity {
             } else {
                 None
             };
+        let through_hole = if sot23.is_none()
+            && sot_other.is_none()
+            && sod.is_none()
+            && molded_diode.is_none()
+            && small_outline.is_none()
+        {
+            parse_through_hole_family(&tokens, metrics.pin_count)
+        } else {
+            None
+        };
         let chip = if small_outline.is_none()
+            && through_hole.is_none()
             && sot23.is_none()
             && sot_other.is_none()
             && sod.is_none()
@@ -689,6 +783,8 @@ impl PackageIdentity {
             )
         } else if let Some((family, prefix, pins, pitch)) = small_outline {
             (family, Some(prefix.to_owned()), pins, pitch)
+        } else if let Some((family, prefix, pins)) = through_hole {
+            (family, Some(prefix.to_owned()), pins, None)
         } else if chip.is_some() {
             (PackageFamily::Chip, None, Some(2), None)
         } else {
@@ -755,6 +851,10 @@ impl PackageIdentity {
                 | PackageFamily::QuadFlatNoLead
                 | PackageFamily::QuadFlat
                 | PackageFamily::GridArray
+                | PackageFamily::Dip
+                | PackageFamily::Sip
+                | PackageFamily::ToThroughHole
+                | PackageFamily::PinHeader
         )
     }
 
@@ -782,9 +882,26 @@ impl PackageIdentity {
                 self.outline_token, candidate.outline_token
             ));
         }
-        if self.geometry.mounting != Mounting::Smd || candidate.geometry.mounting != Mounting::Smd
+        let is_through_hole_family = matches!(
+            self.family,
+            PackageFamily::Dip
+                | PackageFamily::Sip
+                | PackageFamily::ToThroughHole
+                | PackageFamily::PinHeader
+        );
+        let expected_mounting = if is_through_hole_family {
+            Mounting::ThroughHole
+        } else {
+            Mounting::Smd
+        };
+        if self.geometry.mounting != expected_mounting
+            || candidate.geometry.mounting != expected_mounting
         {
-            return incompatible("结构化直配要求表贴".to_owned());
+            return incompatible(if is_through_hole_family {
+                "结构化直配要求通孔".to_owned()
+            } else {
+                "结构化直配要求表贴".to_owned()
+            });
         }
         if self.exposed_pad_hint != candidate.exposed_pad_hint {
             return incompatible("EP/普通封装提示不一致".to_owned());
@@ -816,6 +933,7 @@ impl PackageIdentity {
                 | PackageFamily::QuadFlatNoLead
                 | PackageFamily::Sot
                 | PackageFamily::MoldedDiode
+                | PackageFamily::ToThroughHole
         ) && self.outline_token.is_some()
             && candidate.outline_token.is_some()
             && self.outline_token != candidate.outline_token;
@@ -1070,6 +1188,22 @@ impl PackageIdentity {
                 &upper_candidate,
                 true,
             ),
+            PackageFamily::Dip
+            | PackageFamily::Sip
+            | PackageFamily::ToThroughHole
+            | PackageFamily::PinHeader => {
+                if self.geometry.mounting != Mounting::ThroughHole
+                    || candidate.geometry.mounting != Mounting::ThroughHole
+                {
+                    return incompatible("通孔封装族直配要求两端均为通孔".to_owned());
+                }
+                self.evaluate_structured_family(
+                    &candidate,
+                    &normalized_candidate,
+                    &upper_candidate,
+                    false,
+                )
+            }
             _ => incompatible("该封装族尚未启用直配快车道".to_owned()),
         }
     }
@@ -1428,5 +1562,40 @@ mod tests {
             !sma.evaluate_candidate("D_SMB", "Diode_SMD", &sma_geom)
                 .alias_compatible
         );
+    }
+
+    #[test]
+    fn recognizes_common_through_hole_package_families() {
+        let th_geom = |n: usize| {
+            let mut g = grid_pads(n);
+            for pad in &mut g.pads {
+                pad.layer = PadLayer::Multi;
+                pad.hole_diameter_mm = Some(0.8);
+            }
+            g
+        };
+
+        let dip = PackageIdentity::infer_target(&["DIP-8_W7.62mm"], ComponentCategory::IntegratedCircuit, &th_geom(8));
+        assert_eq!(dip.family, PackageFamily::Dip);
+        assert_eq!(dip.pins, Some(8));
+        assert!(dip.is_fast_lane_family());
+
+        let sip = PackageIdentity::infer_target(&["SIP-4"], ComponentCategory::IntegratedCircuit, &th_geom(4));
+        assert_eq!(sip.family, PackageFamily::Sip);
+        assert_eq!(sip.pins, Some(4));
+
+        let to92 = PackageIdentity::infer_target(&["TO-92_Inline"], ComponentCategory::Transistor, &th_geom(3));
+        assert_eq!(to92.family, PackageFamily::ToThroughHole);
+        assert_eq!(to92.outline_token.as_deref(), Some("TO-92"));
+
+        let to220 = PackageIdentity::infer_target(&["TO-220-3_Vertical"], ComponentCategory::Transistor, &th_geom(3));
+        assert_eq!(to220.family, PackageFamily::ToThroughHole);
+        assert_eq!(to220.outline_token.as_deref(), Some("TO-220"));
+        assert!(to220.evaluate_candidate("TO-220-3_Vertical", "Package_TO_SOT_THT", &th_geom(3)).canonical_fast_path);
+        assert!(!to220.evaluate_candidate("TO-92_Inline", "Package_TO_SOT_THT", &th_geom(3)).canonical_fast_path);
+
+        let hdr = PackageIdentity::infer_target(&["PinHeader_1x04_P2.54mm_Vertical"], ComponentCategory::Connector, &th_geom(4));
+        assert_eq!(hdr.family, PackageFamily::PinHeader);
+        assert_eq!(hdr.pins, Some(4));
     }
 }
